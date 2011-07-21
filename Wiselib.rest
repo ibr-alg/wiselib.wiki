@@ -1,7 +1,3 @@
-
-What is the Wiselib?
-=========
-
 The Wiselib is an algorithm library for sensor networks. It contains various algorithm classes (for instance, localization or routing) that can be compiled for several sensor network platforms such as iSense or Contiki, or the sensor network simulator `Shawn <http://shawn.sf.net>`_. It is completely written in C++, and uses templates in the same way as `Boost <http://www.boost.org>`_ and `CGAL <http://www.cgal.org>`_. This makes it possible to write generic and platform independent code that is very efficiently compiled for the various platforms.
 
 We provide easy-to-use interfaces to the OS, which simplifies the development process and decreases the need for dealing with low-level functionality of specific hardware platforms. Algorithms can even be run in a simulation environment first (for debugging purposes, for example), and then compiled for real hardware platforms without changing any line of algorithm code.
