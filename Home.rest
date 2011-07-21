@@ -64,12 +64,12 @@ Wiselib Development
 Introduction
 --------------
 
-* [[Basic Design Components|development/wiselib_design]]
-* [[C++ Usage: **Dos and Dont's** within the Wiselib|development/cpp_usage]]
+* [[Basic Design Components|Basic-Design-Components]]
+* [[C++ Usage: **Dos and Dont's** within the Wiselib|Cpp-Usage]]
 
 First Steps
 --------------
-* **Important:** [[Copy std_config*.h to config*.h|development/config_files]]
+* **Important:** [[Copy std_config*.h to config*.h|Config-Files]]
 * [wiki:development/platforms Supported Platforms]
 * [wiki:development/compiler_setup Compiler Setup]
 * [wiki:development/coding_style Coding Guidelines]
