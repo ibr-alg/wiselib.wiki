@@ -54,8 +54,8 @@ Algorithm Implementations in Wiselib
 
 Wiselib as Development Framework for Experimentation
 --------------
-* Distributed algorithm engineering for networks of tiny artifacts (Computer Science Review) [paper](http://www.sciencedirect.com/science/journal/15740137),
-* Distributed Self-organized Societies of Tiny Artefacts [book](http://www.lulu.com/product/file-download/distributed-self-organized-societies-of-tiny-artefacts/15746771).
+* Distributed algorithm engineering for networks of tiny artifacts (Computer Science Review) `paper <http://www.sciencedirect.com/science/journal/15740137>`_,
+* Distributed Self-organized Societies of Tiny Artefacts `book <http://www.lulu.com/product/file-download/distributed-self-organized-societies-of-tiny-artefacts/15746771>`_.
 
 
 Wiselib Development
@@ -63,6 +63,7 @@ Wiselib Development
 
 Introduction
 --------------
+
 * [[Basic Design Components|development/wiselib_design]]
 * [[C++ Usage: **Dos and Dont's** within the Wiselib|development/cpp_usage]]
 
