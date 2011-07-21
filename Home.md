@@ -24,16 +24,19 @@ Algorithms can be directly integrated in your application. For example, when dev
     * `https://svn.itm.uni-luebeck.de/wisebed/wiselib/tags/2011-07-19-github` (*tag made directly before moving to github*)
 
 # Wiselib Papers and Presentations
+
 ## Wiselib Design
- * Wiselib: A Generic Algorithm Library for Heterogeneous Sensor Networks (EWSN2010) [http://arxiv.org/abs/1101.3067 paper], [http://www.ibr.cs.tu-bs.de/users/tbaum/paper/2010-02-ewsn-wiselib.ppt slides].
+* Wiselib: A Generic Algorithm Library for Heterogeneous Sensor Networks (EWSN2010) [paper](http://arxiv.org/abs/1101.3067), [slides](http://www.ibr.cs.tu-bs.de/users/tbaum/paper/2010-02-ewsn-wiselib.ppt).
+
 ## Algorithm Implementations in Wiselib
- * Topology control algorithms in WISELIB (ICSE2010) [http://portal.acm.org/citation.cfm?id=1809111.1809118 paper],
- * A Protocol for Self-Synchronized Duty-Cycling in Sensor Networks: Generic Implementation in Wiselib (MSN10) [http://arxiv.org/abs/1010.4385 paper],
- * Distributed Game-Theoretic Vertex Coloring (OPODIS'10) [http://www.springerlink.com/index/4062434442L7360R.pdf paper],
- * Bridging the Gap between Simulated Sensor Nodes and the Real World (REALWSN10) [http://www.springerlink.com/content/v475321590823640/ paper].
+* Topology control algorithms in WISELIB (ICSE2010) [paper](http://portal.acm.org/citation.cfm?id=1809111.1809118),
+* A Protocol for Self-Synchronized Duty-Cycling in Sensor Networks: Generic Implementation in Wiselib (MSN10) [paper](http://arxiv.org/abs/1010.4385),
+* Distributed Game-Theoretic Vertex Coloring (OPODIS'10) [paper](http://www.springerlink.com/index/4062434442L7360R.pdf),
+* Bridging the Gap between Simulated Sensor Nodes and the Real World (REALWSN10) [paper](http://www.springerlink.com/content/v475321590823640/).
+
 ## Wiselib as Development Framework for Experimentation
- * Distributed algorithm engineering for networks of tiny artifacts (Computer Science Review) [http://www.sciencedirect.com/science/journal/15740137 paper],
- * Distributed Self-organized Societies of Tiny Artefacts [http://www.lulu.com/product/file-download/distributed-self-organized-societies-of-tiny-artefacts/15746771 book].
+* Distributed algorithm engineering for networks of tiny artifacts (Computer Science Review) [paper](http://www.sciencedirect.com/science/journal/15740137),
+* Distributed Self-organized Societies of Tiny Artefacts [book](http://www.lulu.com/product/file-download/distributed-self-organized-societies-of-tiny-artefacts/15746771).
 
 # Wiselib Development
 
