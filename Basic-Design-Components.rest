@@ -3,7 +3,7 @@ Basic Design Components
 ****************
 
 Structure
-=================
+=========
 
 The Wiselib is divided into multiple parts: The external interface that defines the interface to the OS, the internal interface that defines internally available data structures, and algorithms such as routing or time synchronization. As with other C++ template libraries such as the STL or CGAL, the fundamental design parts are `concepts` and `models`. A concept is an `interface description`, only existing in documentation. It describes exactly both the types that are defined in a class, and the provided methods with expected parameters. A model in turn is the `implementation` of one (or also more) concepts - each type and each method that is described in the concept must be provided in the model.
 
@@ -14,7 +14,7 @@ Algorithms are, as basically everything else within the Wiselib, implemented as 
 Next, each part of the Wiselib (connection to the underlying OS, data structures, platform independent serialization for heterogeneous message delivery) is described separately, as well as a first example of integrating a Wiselib algorithm in the own application.
 
 External Interface - Os Facets
-------------------------------------------
+--------------
 
 The External Interface provides access to the underlying OS. This can be a sensor node OS such as Contiki or the iSense OS, a simulator such as Shawn or TOSSIM, or also a component model such as OpenCom. It offers OS specific functionality; e.g., sending a message over the radio or the time-based registration of an event. The concepts for these functions are therefore held as generic as possible. For instance, the basic radio can only be used for sending a message to a given destination, registration of a callback for received messages, and returning the id of the node. Furthermore, there are concepts derived from the basic ones. In case of the radio, there are a TX radio (ability to change transmission power) and an extended-data-radio (ability to add extended data such as link quality indicator to received messages).
 
@@ -40,7 +40,7 @@ Example concepts for external interface/Os facets are:
 * ...
 
 Internal Interface - Data Structures
-------------------------------------------
+--------------
 
 The internal interface contains data structures that can be used in an algorithm. For example, this may be a routing table for routing algorithms, or simply a list of neighbors provided by a neighborhood discovery algorithm. The reason for hiding these data structures behind concepts is that the Wiselib deals with a high amount of different platforms: From tiny micro-controllers such as a MSP430 running firmware that does not provide dynamic memory allocation, over high-end nodes such as an iMote2 that is able to even run an embedded Linux, to simulators running on ordinary PCs. In the former case, we need static data structures where the size is known at compile-time, whereas a PC may offer the STL. The approach with the Internal Interface allows for passing exactly the data structure that is most suitable for the appropriate target platform.
 
@@ -49,7 +49,7 @@ We provide a subset of the STL, called pSTL (pico STL), which includes the basic
 Our subset of the STL contains all important data structures such as list, stack, queue, and map. Based on these data structures, we also offer specializations: E.g., a routing table as a map with a node id as key type, or a neighbor list as a container of node ids.
 
 Algorithms
-------------------------------------------
+--------------
 
 The Wiselib contains different kinds of algorithms; from simple neighborhood discovery solutions, over routing algorithms, to localization or time-synchronization protocols. Each algorithm expects the needed connection to the underlying OS - the parts of the External Interface - and the needed data structures as template parameters. It then uses the appropriate models as described in the concept. An example may look as follows:
 ::
@@ -82,7 +82,7 @@ Among others, we have concepts for the following algorithms in the Wiselib:
 
 
 Message Delivery in Heterogeneous Systems
-------------------------------------------
+--------------
 
 Due to the support for many different platforms, there are many diversities in bit-width, endianness, and alignment restrictions. For instance, the MSP430 is a 16-bit platform, whereas iSense is 32-bit; the MSP430 cannot read an ``uint16_t`` directly from an odd address; iSense requires quad-byte access when dealing with 32-bit values. We address this issue also with templates. Basically, there is a ``read`` and a ``write`` method available, both allowing for reading data from or writing data to a buffer. These methods can be specialized for individual systems via template specialization; hence, completely transparent for the user.
 
@@ -98,7 +98,7 @@ As an example, such a buffer can be accessed as follows.
   write<OsModel, block_data_t, uint16_t>( buffer + 4, store );
 
 User Applications
-=================
+=========
 
 Finally, an algorithm must be integrated in an user application. The Wiselib is basically only an algorithm library, not providing any compilation ability - compilation must be done from the application, where algorithms are included. However, a part of the Wiselib are several examples of how to integrate an algorithm.
 
