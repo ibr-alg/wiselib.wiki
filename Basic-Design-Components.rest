@@ -84,11 +84,11 @@ Among others, we have concepts for the following algorithms in the Wiselib:
 Message Delivery in Heterogeneous Systems
 ------------------------------------------
 
-Due to the support for many different platforms, there are many diversities in bit-width, endianness, and alignment restrictions. For instance, the MSP430 is a 16-bit platform, whereas iSense is 32-bit; the MSP430 cannot read an {{{uint16_t}}} directly from an odd address; iSense requires quad-byte access when dealing with 32-bit values. We address this issue also with templates. Basically, there is a {{{read}}} and a {{{write}}} method available, both allowing for reading data from or writing data to a buffer. These methods can be specialized for individual systems via template specialization; hence, completely transparent for the user.
+Due to the support for many different platforms, there are many diversities in bit-width, endianness, and alignment restrictions. For instance, the MSP430 is a 16-bit platform, whereas iSense is 32-bit; the MSP430 cannot read an ``uint16_t`` directly from an odd address; iSense requires quad-byte access when dealing with 32-bit values. We address this issue also with templates. Basically, there is a ``read`` and a ``write`` method available, both allowing for reading data from or writing data to a buffer. These methods can be specialized for individual systems via template specialization; hence, completely transparent for the user.
 
 As an example, such a buffer can be accessed as follows.
-{{{
-#!cpp
+::
+
   block_data_t buffer[Radio::MAX_MESSAGE_LENGTH];
   ...
   uint8_t value;
@@ -96,57 +96,54 @@ As an example, such a buffer can be accessed as follows.
   ...
   uint16_t store = 42;
   write<OsModel, block_data_t, uint16_t>( buffer + 4, store );
-}}}
 
 User Applications
 =================
 
 Finally, an algorithm must be integrated in an user application. The Wiselib is basically only an algorithm library, not providing any compilation ability - compilation must be done from the application, where algorithms are included. However, a part of the Wiselib are several examples of how to integrate an algorithm.
 
-There are two sub-folders, {{{iapps}}} and {{{shawn_apps}}}, the former showing examples of algorithms directly used in an iSense application, the latter contains examples of integration in a Shawn processor.
+There are two sub-folders, ``iapps`` and ``shawn_apps``, the former showing examples of algorithms directly used in an iSense application, the latter contains examples of integration in a Shawn processor.
 
-Furthermore, it is possible to create a so-called {{{Generic Wiselib Application}}}, which can be compiled for several platforms without changing any line of code; instead, just the make target. Examples can be found in the sub-folder {{{applications}}} and basically work as follows.
+Furthermore, it is possible to create a so-called ``Generic Wiselib Application``, which can be compiled for several platforms without changing any line of code; instead, just the make target. Examples can be found in the sub-folder ``applications`` and basically work as follows.
 
-First, one must implement an {{{application_main}}}-method, which expects a parameter of type {{{Os::AppMainParameter&}}}. Second, a class must be written that provides at least a {{{init}}}-method expecting the ''AppMainParameter'' as parameter. Inside the {{{init}}}-method, instances of Os facets must be created. Finally, the self-written class must be passed as template parameter to a class {{{WiselibApplication}}}, which in turn is called in the {{{application_main}}}-method. Altogether, this looks as follows.
-{{{
-#!cpp
-#include "external_interface/external_interface.h"
-#include "algorithms/routing/tree/tree_routing.h"
+First, one must implement an ``application_main``-method, which expects a parameter of type ``Os::AppMainParameter&```. Second, a class must be written that provides at least a ``init``-method expecting the `AppMainParameter` as parameter. Inside the ``init``-method, instances of Os facets must be created. Finally, the self-written class must be passed as template parameter to a class ``WiselibApplication``, which in turn is called in the ``application_main``-method. Altogether, this looks as follows.
+::
 
-// OSMODEL is defined by the provided makefiles, and thus adapts automatically to current platform
-typedef wiselib::OSMODEL Os;
-typedef wiselib::TreeRouting<Os, Os::Radio, Os::Timer, Os::Debug> TreeRouting;
+  #include "external_interface/external_interface.h"
+  #include "algorithms/routing/tree/tree_routing.h"
 
-class TreeRoutingApplication
-{
-   public:
-      void init( Os::AppMainParameter& value )
-      {
-         Os::Radio& radio = wiselib::FacetProvider<Os, Os::Radio>::get_facet( value );
-         Os::Timer& timer = wiselib::FacetProvider<Os, Os::Timer>::get_facet( value );
-         Os::Debug& debug = wiselib::FacetProvider<Os, Os::Debug>::get_facet( value );
+  // OSMODEL is defined by the provided makefiles, and thus adapts automatically to current platform
+  typedef wiselib::OSMODEL Os;
+  typedef wiselib::TreeRouting<Os, Os::Radio, Os::Timer, Os::Debug> TreeRouting;
 
-         tree_routing.init( radio, timer, debug );
-         timer.set_timer<TreeRoutingApplication, &TreeRoutingApplication::start>( 500, this, 0 );
-      }
-      // --------------------------------------------------------------------
-      void start( void* )
-      {
-         tree_routing.send( 1, 0, 0 );
-      }
-   private:
-      TreeRouting tree_routing;
-};
-// --------------------------------------------------------------------------
-// --------------------------------------------------------------------------
-// --------------------------------------------------------------------------
-wiselib::WiselibApplication<Os, TreeRoutingApplication> routing_app;
+  class TreeRoutingApplication
+  {
+     public:
+        void init( Os::AppMainParameter& value )
+        {
+           Os::Radio& radio = wiselib::FacetProvider<Os, Os::Radio>::get_facet( value );
+           Os::Timer& timer = wiselib::FacetProvider<Os, Os::Timer>::get_facet( value );
+           Os::Debug& debug = wiselib::FacetProvider<Os, Os::Debug>::get_facet( value );
 
-void application_main( Os::AppMainParameter& value )
-{
-   routing_app.init( value );
-}
+           tree_routing.init( radio, timer, debug );
+           timer.set_timer<TreeRoutingApplication, &TreeRoutingApplication::start>( 500, this, 0 );
+        }
+        // --------------------------------------------------------------------
+        void start( void* )
+        {
+           tree_routing.send( 1, 0, 0 );
+        }
+     private:
+        TreeRouting tree_routing;
+  };
+  // --------------------------------------------------------------------------
+  // --------------------------------------------------------------------------
+  // --------------------------------------------------------------------------
+  wiselib::WiselibApplication<Os, TreeRoutingApplication> routing_app;
 
-}}}
+  void application_main( Os::AppMainParameter& value )
+  {
+     routing_app.init( value );
+  }
 
 Note that this way it is very easy to put the same algorithm on different hardware platforms, just by changing the makefile target.
