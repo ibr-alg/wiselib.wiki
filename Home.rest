@@ -66,30 +66,38 @@ Introduction
 --------------
 
 * [[Basic Design Components|Basic-Design-Components]]
-* [[C++ Usage: **Dos and Dont's** within the Wiselib|Cpp-Usage]]
+* [[C++ Usage: *Dos and Dont's* within the Wiselib|Cpp-Usage]]
 
 First Steps
 --------------
+
 * **Important:** [[Copy std_config*.h to config*.h|Config-Files]]
-* [wiki:development/platforms Supported Platforms]
-* [wiki:development/compiler_setup Compiler Setup]
-* [wiki:development/coding_style Coding Guidelines]
+* [[Supported Platforms]]
+* [[Compiler Setup]]
+* [[Coding Guidelines]]
+* [[Basic Rules for Algorithm Development]]
 * [wiki:development/rules_algorithm_development Basic Rules for Algorithm Development]
 * Wiselib Application Development - Examples of how to integrate an algorithm in an application
-* [wiki:development/applications/generic_wiselib_application Generic Wiselib Application] (How to write an application that can be compiled for different platforms)
-       * [wiki:development/applications/generic_isense iSense: Prepare Generic Wiselib Application]
-       * [wiki:development/applications/generic_shawn Shawn: Prepare Generic Wiselib Application]
-       * [wiki:development/applications/generic_contiki Contiki: Prepare Generic Wiselib Application]
-       * [wiki:development/applications/generic_tinyos TinyOs: Prepare Generic Wiselib Application]
-     * [wiki:development/applications/isense_wiselib_application iSense Wiselib Application] (Direct integration in iSense applications)
-     * [wiki:development/applications/shawn_wiselib_application Shawn Wiselib Application] (Direct integration in Shawn processor)
+
+  - [wiki:development/applications/generic_wiselib_application Generic Wiselib Application] (How to write an application that can be compiled for different platforms)
+
+    + [wiki:development/applications/generic_isense iSense: Prepare Generic Wiselib Application]
+    + [wiki:development/applications/generic_shawn Shawn: Prepare Generic Wiselib Application]
+    + [wiki:development/applications/generic_contiki Contiki: Prepare Generic Wiselib Application]
+    + [wiki:development/applications/generic_tinyos TinyOs: Prepare Generic Wiselib Application]
+
+  - [wiki:development/applications/isense_wiselib_application iSense Wiselib Application] (Direct integration in iSense applications)
+  - [wiki:development/applications/shawn_wiselib_application Shawn Wiselib Application] (Direct integration in Shawn processor)
 
 Tutorials
 --------------
+
    * [wiki:development/wiselib_school Wiselib School - Slides and Source Code]
    * [wiki:wiselib_programming_hints Programming Hints]
+
 Advanced Topics
 --------------
+
    * [wiki:wiselib_callbacks Callbacks]
    * [wiki:wiselib_messages Message Delivery in Heterogeneous Networks]
 
