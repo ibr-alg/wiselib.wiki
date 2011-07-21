@@ -76,30 +76,29 @@ First Steps
 * [[Compiler Setup]]
 * [[Coding Guidelines]]
 * [[Basic Rules for Algorithm Development]]
-* [wiki:development/rules_algorithm_development Basic Rules for Algorithm Development]
 * Wiselib Application Development - Examples of how to integrate an algorithm in an application
 
-  - [wiki:development/applications/generic_wiselib_application Generic Wiselib Application] (How to write an application that can be compiled for different platforms)
+  - [[Generic Wiselib Application]] (How to write an application that can be compiled for different platforms)
 
-    + [wiki:development/applications/generic_isense iSense: Prepare Generic Wiselib Application]
-    + [wiki:development/applications/generic_shawn Shawn: Prepare Generic Wiselib Application]
-    + [wiki:development/applications/generic_contiki Contiki: Prepare Generic Wiselib Application]
-    + [wiki:development/applications/generic_tinyos TinyOs: Prepare Generic Wiselib Application]
+    + [[iSense: Prepare Generic Wiselib Application|Generic-Wiselib-Application-iSense]]
+    + [[Shawn: Prepare Generic Wiselib Application|Generic-Wiselib-Application-Shawn]]
+    + [[Contiki: Prepare Generic Wiselib Application|Generic-Wiselib-Application-Contiki]]
+    + [[TinyOs: Prepare Generic Wiselib Application|Generic-Wiselib-Application-TinyOs]]
 
-  - [wiki:development/applications/isense_wiselib_application iSense Wiselib Application] (Direct integration in iSense applications)
-  - [wiki:development/applications/shawn_wiselib_application Shawn Wiselib Application] (Direct integration in Shawn processor)
+  - [[iSense Wiselib Application|Direct-Integration-iSense-Application]] (Direct integration in iSense applications)
+  - [[Shawn Wiselib Application|Direct-Integration-Shawn-Application]] (Direct integration in Shawn processor)
 
 Tutorials
 --------------
 
-   * [wiki:development/wiselib_school Wiselib School - Slides and Source Code]
-   * [wiki:wiselib_programming_hints Programming Hints]
+* [[Wiselib School - Slides and Source Code|Tutorials-Wiselib-School]]
+* [[Programming Hints]]
 
 Advanced Topics
 --------------
 
-   * [wiki:wiselib_callbacks Callbacks]
-   * [wiki:wiselib_messages Message Delivery in Heterogeneous Networks]
+* [[Callbacks|Advanced-Topics-Callbacks]]
+* [[Message Delivery in Heterogeneous Networks|Advanced-Topics-Message-Delivery]]
 
 
 Wiselib Design
@@ -109,26 +108,21 @@ Concepts and Models
 --------------
 
 Wiselib Design (concepts and models) is documented as Doxygen documentation. Follow the link for details:
-  * [http://www.ibr.cs.tu-bs.de/users/tbaum/wiselib/doxygen/testing/html/index.html Wiselib Design] (Doxygen generated Documentation)
-  * [wiki:design/backup Backup Wiselib Design] (old Wiki-based documentation)
+
+* `Wiselib Design <http://www.ibr.cs.tu-bs.de/users/tbaum/wiselib/doxygen/testing/html/index.html>`_ (Doxygen generated Documentation)
+* `Backup Wiselib Concepts <http://www.wiselib.org/wiki/design/backup>`_ (old Wiki-based documentation)
 
 Message ID Allocation
 --------------
-  * [wiki:design/messages/id_allocation Reserved Message IDs]
+
+* [[Reserved Message IDs]]
 
 
 Background Information
 =========
 
-  * [wiki:general_cpp General C++ Issues]
-  * [wiki:cpp_compiler C++-Compiler for Embedded Systems] (and their restrictions)
-  * [wiki:sensor_nodes Sensor Node Hardware]
-  * [wiki:sensor_oss Sensor Node OSs] (Information about Contiki, TinyOS, iSense OS, ...)
-  * [wiki:delegates Delegates] (concept for callback realization without virtual member functions)
-
-
-Refactoring
-=========
-
-  * [wiki:temporary_refactoring_page Temporary page for facet refactoring documentation]
-  * [wiki:wikistart_backup backup Wiki-Start]
+* [[General C++ Issues|Background-General_Cpp]]
+* [[C++-Compiler for Embedded Systems|Background-Cpp_Compiler]] (and their restrictions)
+* [[Sensor Node Hardware|Background-Sensor_Node_Hardware]]
+* [[Sensor Node OSs|Background-Sensor_Node_OSs]] (Information about Contiki, TinyOS, iSense OS, ...)
+* [[Delegates|Background-Delegates]] (concept for callback realization without virtual member functions)
