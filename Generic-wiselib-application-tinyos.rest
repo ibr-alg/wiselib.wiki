@@ -27,66 +27,64 @@ Once this is done, **change to**
 Preparing the Environment
 --------------
 
-For the Tinyos integration, the corresponding [http://docs.tinyos.net/index.php/Installing_TinyOS_2.1.1 Installing TinyOs] documentation should be used. On my Debian system, I did the following:
-  * Installed {{{nesc}}} and {{{tinyos-tools}}} from the given repository (e.g., {{{deb http://tinyos.stanford.edu/tinyos/dists/ubuntu <distribution> main}}}) via {{{apt-get}}}
-  * Downloaded [http://tinyos.stanford.edu/tinyos-rpms/tinyos-2.1.1-3.ubuntu.noarch.rpm TinyOs 2.1.1] (converted it with {alien --to-tgz ...} to tar archive)
-  * Generated {{{tinyos.sh}}}, where {{{TOSROOT, TOSDIR, CLASSPATH, MAKERULES}}} were exported. Added {{{tinyos.sh}}} to {{{~/.bashrc}}}.
-  * Downloaded and compiled both {{{mspgcc4}}} and {{{avr-gcc}}} separately, since '''C++-support''' is needed - see [wiki:development/compiler_setup Compiler Setup] for details
+For the Tinyos integration, the corresponding `Installing TinyOs <http://docs.tinyos.net/index.php/Installing_TinyOS_2.1.1>`_ documentation should be used. On my Debian system, I did the following:
+
+* Installed ``nesc`` and ``tinyos-tools`` from the given repository (e.g., ``deb http://tinyos.stanford.edu/tinyos/dists/ubuntu <distribution> main``) via ``apt-get``
+* Downloaded `TinyOs 2.1.1 <http://tinyos.stanford.edu/tinyos-rpms/tinyos-2.1.1-3.ubuntu.noarch.rpm>`_ (converted it with ``alien --to-tgz ...`` to tar archive)
+* Generated ``tinyos.sh``, where ``TOSROOT, TOSDIR, CLASSPATH, MAKERULES`` were exported. Added ``tinyos.sh`` to ``~/.bashrc``.
+* Downloaded and compiled both ``mspgcc4`` and ``avr-gcc`` separately, since **C++-support** is needed - see [[Compiler Setup]] for details
 
 TOSSIM
 --------------
 
-Before working with Tinyos on real nodes, we are going to let a Wiselib application run in [http://docs.tinyos.net/index.php/TOSSIM TOSSIM] (we assume that you are currently in directory {{{wiselib/applications/example_app}}}). Run
-{{{
+Before working with Tinyos on real nodes, we are going to let a Wiselib application run in `TOSSIM <http://docs.tinyos.net/index.php/TOSSIM>`_ (we assume that you are currently in directory ``wiselib/applications/example_app``). Run
+::
   make tinyos-tossim
-}}}
-to generate the required {{{_TOSSIMmodule.so}}}. The output should look as follows:
-{{{
-make -f /home/tbaum/develop/wiselib.svn//applications/Makefile.tinyos.tossim micaz sim tinyos-tossim
-[...]
-g++ -shared -fPIC -DTINYOS -DOSMODEL=TinyOsModel -DTINYOS_TOSSIM -I. -I/home/tbaum/develop/wiselib.svn//wiselib.stable -I/home/tbaum/develop/wiselib.svn//wiselib.testing \
+
+to generate the required ``_TOSSIMmodule.so``. The output should look as follows:
+::
+  make -f /home/tbaum/develop/wiselib.svn//applications/Makefile.tinyos.tossim micaz sim tinyos-tossim
+  [...]
+  g++ -shared -fPIC -DTINYOS -DOSMODEL=TinyOsModel -DTINYOS_TOSSIM -I. -I/home/tbaum/develop/wiselib.svn//wiselib.stable -I/home/tbaum/develop/wiselib.svn//wiselib.testing \
                 -o out/tinyos_timer.so -c /home/tbaum/develop/wiselib.svn//wiselib.stable/external_interface/tinyos/tinyos_timer.cpp
-[...]
-compiling /home/tbaum/develop/wiselib.svn//wiselib.stable/external_interface/tinyos/TinyosWiselibGlueAppC to object file sim.o
-ncc -c -shared -fPIC -o simbuild/micaz/sim.o -g -O0 -I/home/tbaum/develop/wiselib.svn//wiselib.stable/external_interface/tinyos/ -DTINYOS_TOSSIM -tossim -fnesc-nido-tosnodes=1000 -fnesc-simulate -fnesc-nido-motenumber=sim_node\(\) -fnesc-gcc=gcc -Wall -Wshadow -Wnesc-all -target=micaz -fnesc-cfile=simbuild/micaz/app.c -board=micasb -DDEFINED_TOS_AM_GROUP=0x22 --param max-inline-insns-single=100000 -I/home/tbaum/develop/sensor-os/tinyos/tinyos-2.1.1/tos/lib/printf -DIDENT_APPNAME=\"/home/tbaum/dev\" -DIDENT_USERNAME=\"tbaum\" -DIDENT_HOSTNAME=\"bical\" -DIDENT_USERHASH=0x6ed7351fL -DIDENT_TIMESTAMP=0x4d583d58L -DIDENT_UIDHASH=0x7e300f73L -Wno-nesc-data-race /home/tbaum/develop/wiselib.svn//wiselib.stable/external_interface/tinyos/TinyosWiselibGlueAppC.nc   -fnesc-dump=components -fnesc-dump=variables -fnesc-dump=constants -fnesc-dump=typedefs -fnesc-dump=interfacedefs -fnesc-dump=tags -fnesc-dumpfile=app.xml
+  [...]
+  compiling /home/tbaum/develop/wiselib.svn//wiselib.stable/external_interface/tinyos/TinyosWiselibGlueAppC to object file sim.o
+  ncc -c -shared -fPIC -o simbuild/micaz/sim.o -g -O0 -I/home/tbaum/develop/wiselib.svn//wiselib.stable/external_interface/tinyos/ -DTINYOS_TOSSIM -tossim -fnesc-nido-tosnodes=1000 -fnesc-simulate -fnesc-nido-motenumber=sim_node\(\) -fnesc-gcc=gcc -Wall -Wshadow -Wnesc-all -target=micaz -fnesc-cfile=simbuild/micaz/app.c -board=micasb -DDEFINED_TOS_AM_GROUP=0x22 --param max-inline-insns-single=100000 -I/home/tbaum/develop/sensor-os/tinyos/tinyos-2.1.1/tos/lib/printf -DIDENT_APPNAME=\"/home/tbaum/dev\" -DIDENT_USERNAME=\"tbaum\" -DIDENT_HOSTNAME=\"bical\" -DIDENT_USERHASH=0x6ed7351fL -DIDENT_TIMESTAMP=0x4d583d58L -DIDENT_UIDHASH=0x7e300f73L -Wno-nesc-data-race /home/tbaum/develop/wiselib.svn//wiselib.stable/external_interface/tinyos/TinyosWiselibGlueAppC.nc   -fnesc-dump=components -fnesc-dump=variables -fnesc-dump=constants -fnesc-dump=typedefs -fnesc-dump=interfacedefs -fnesc-dump=tags -fnesc-dumpfile=app.xml
   compiling Python support and C libraries into pytossim.o, tossim.o, and c-support.o
-[...]
-show sizes...
-size _TOSSIMmodule.so
-   text    data     bss     dec     hex filename
- 261311    6540  575304  843155   cdd93 _TOSSIMmodule.so
-}}}
+  [...]
+  show sizes...
+  size _TOSSIMmodule.so
+    text    data     bss     dec     hex filename
+    261311    6540  575304  843155   cdd93 _TOSSIMmodule.so
 
-{{{_TOSSIMmodule.so}}} is successfully generated and already contains the {{{example_app}}} application. Now, TOSSIM can be started to run the application. For simplicity reasons, we already provide a start script that runs a network with 10 nodes. The script is located in {{{wiselib.stable/external_interface/tinyos/tossim}}}. From the current directory, just run
-{{{
+``_TOSSIMmodule.so`` is successfully generated and already contains the ``example_app`` application. Now, TOSSIM can be started to run the application. For simplicity reasons, we already provide a start script that runs a network with 10 nodes. The script is located in ``wiselib.stable/external_interface/tinyos/tossim``. From the current directory, just run
+::
   ../../wiselib.stable/external_interface/tinyos/tossim/start-tossim.py
-}}}
-and you should get an output as follows:
-{{{
-Preparing simulation.
-Booting  0  at time  27235055722
-Booting  1  at time  74506531273
-Booting  2  at time  25220777639
-Booting  3  at time  90746688971
-Booting  4  at time  48789724912
-Booting  5  at time  13240591781
-Booting  6  at time  24350460061
-Booting  7  at time  64820497627
-Booting  8  at time  74987932607
-Booting  9  at time  77594729803
-Starting simulation.
-DEBUG (5): Hello World from Example Application!
-DEBUG (5): Node 5: Application booted at 0:0:1.324059178.
-DEBUG (6): Hello World from Example Application!
-DEBUG (6): Node 6: Application booted at 0:0:2.435046006.
-[...]
-DEBUG (2): received msg at 2 from 3
-DEBUG (2):   message is hello world!
-DEBUG (4): received msg at 4 from 3
-DEBUG (4):   message is hello world!
-Completed simulation.
-}}}
 
+and you should get an output as follows:
+::
+  Preparing simulation.
+  Booting  0  at time  27235055722
+  Booting  1  at time  74506531273
+  Booting  2  at time  25220777639
+  Booting  3  at time  90746688971
+  Booting  4  at time  48789724912
+  Booting  5  at time  13240591781
+  Booting  6  at time  24350460061
+  Booting  7  at time  64820497627
+  Booting  8  at time  74987932607
+  Booting  9  at time  77594729803
+  Starting simulation.
+  DEBUG (5): Hello World from Example Application!
+  DEBUG (5): Node 5: Application booted at 0:0:1.324059178.
+  DEBUG (6): Hello World from Example Application!
+  DEBUG (6): Node 6: Application booted at 0:0:2.435046006.
+  [...]
+  DEBUG (2): received msg at 2 from 3
+  DEBUG (2):   message is hello world!
+  DEBUG (4): received msg at 4 from 3
+  DEBUG (4):   message is hello world!
+  Completed simulation.
 
 Bring Application to Nodes
 --------------
