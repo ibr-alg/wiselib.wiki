@@ -133,7 +133,7 @@ After the code is compiled, it can be run by, for instance, the following config
   random_seed action=create filename=.rseed
   
   prepare_world edge_model=list comm_model=disk_graph range=3.5 transm_model=stats_chain
-chain_transm_model name=reliable
+  chain_transm_model name=reliable
   
   routing_algorithm=dsdv
   rect_world width=80 height=80 count=800 processors=wiselib
