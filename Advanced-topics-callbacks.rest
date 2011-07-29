@@ -85,12 +85,12 @@ Registration at Timer in External Interface
 Another example is the registration of a timer event in the external interface. The registration method may look as follows.
 ::
   template<typename T, void (T::*TMethod)(void*)>
-  static inline int
-  set_timer( Os *os, milli_type_t millis, T *obj_pnt, void *userdata )
+  int
+  set_timer( milli_type_t millis, T *obj_pnt, void *userdata )
   { ... }
 
 Then, one can add a timer event as follows.
 ::
-  Timer::template set_timer<self_type, &self_type::timer_elapsed>( os(), 15, this, 0 );
+  timer_->template set_timer<self_type, &self_type::timer_elapsed>( 15, this, 0 );
 
 The syntax may seem a little bit odd, but is correct. The *Timer::template* is used to tell the compiler that the *set_timer*-method is a templated method, which must be done in some circumstances.
