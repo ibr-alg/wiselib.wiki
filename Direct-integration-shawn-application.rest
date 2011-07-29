@@ -53,63 +53,53 @@ When everything compiled successfully, Shawn is ready to integrate Wiselib algor
 Code Integration
 =========
 
-In the {{{wiselib}}} folder, there is already a simple example of how to integrate a routing algorithm into Shawn: the {{{wiselib_example_processor}}}. Let's have a look into the most important parts.
+In the ``wiselib`` folder, there is already a simple example of how to integrate a routing algorithm into Shawn: the ``wiselib_example_processor``. Let's have a look into the most important parts.
 
 First of all, the needed parts of the Wiselib must be included. That is, for example:
-{{{
-#!cpp
-#include "external_interface/shawn/shawn_os.h"
-#include "external_interface/shawn/shawn_radio.h"
-#include "external_interface/shawn/shawn_timer.h"
-#include "external_interface/shawn/shawn_debug.h"
-#include "internal_interface/routing_table/routing_table_static_array.h"
-#include "internal_interface/routing_table/routing_table_stl_map.h"
-#include "algorithms/routing/dsdv/dsdv_routing.h"
-#include "algorithms/routing/dsr/dsr_routing.h"
-#include "algorithms/routing/tree/tree_routing.h"
-#include "algorithms/routing/flooding/flooding_algorithm.h"
-}}}
+::
+  #include "external_interface/shawn/shawn_os.h"
+  #include "external_interface/shawn/shawn_radio.h"
+  #include "external_interface/shawn/shawn_timer.h"
+  #include "external_interface/shawn/shawn_debug.h"
+  #include "internal_interface/routing_table/routing_table_static_array.h"
+  #include "internal_interface/routing_table/routing_table_stl_map.h"
+  #include "algorithms/routing/dsdv/dsdv_routing.h"
+  #include "algorithms/routing/dsr/dsr_routing.h"
+  #include "algorithms/routing/tree/tree_routing.h"
+  #include "algorithms/routing/flooding/flooding_algorithm.h"
 
 After that, the algorithms must be defined as they are going to be used:
-{{{
-#!cpp
-typedef wiselib::ShawnOsModel Os;
-typedef wiselib::StaticArrayRoutingTable<Os, Os::Radio, 8, wiselib::DsdvRoutingTableValue<Os, Os::Radio> > DsdvRoutingTable;
-typedef wiselib::DsdvRouting<Os, DsdvRoutingTable> dsdv_routing_t;
-}}}
+::
+  typedef wiselib::ShawnOsModel Os;
+  typedef wiselib::StaticArrayRoutingTable<Os, Os::Radio, 8, wiselib::DsdvRoutingTableValue<Os, Os::Radio> > DsdvRoutingTable;
+  typedef wiselib::DsdvRouting<Os, DsdvRoutingTable> dsdv_routing_t;
 
-In case an own processor is used, it must be derived from {{{ExtIfaceProcessor}}}:
-{{{
-#!cpp
-class WiselibExampleProcessor
-       : public virtual ExtIfaceProcessor
-   {
-      [...]
-}}}
+In case an own processor is used, it must be derived from ``ExtIfaceProcessor``:
+::
+  class WiselibExampleProcessor
+     : public virtual ExtIfaceProcessor
+  {
+     [...]
 
 We also need an instance of the algorithm, and the needed external interfaces:
-{{{
-#!cpp
-   private:
-      dsdv_routing_t dsdv_routing_;
-      ShawnOs os_;
-      Os::Radio wiselib_radio_;
-      Os::Timer wiselib_timer_;
-      Os::Debug wiselib_debug_;
-}}}
+::
+  private:
+     dsdv_routing_t dsdv_routing_;
+     ShawnOs os_;
+     Os::Radio wiselib_radio_;
+     Os::Timer wiselib_timer_;
+     Os::Debug wiselib_debug_;
 
 Once this is done, the own algorithm can be used. The external interfaces can be initialized as follows:
-{{{
-#!cpp
-   WiselibExampleProcessor::
-   WiselibExampleProcessor()
-      : wiselib_radio_ ( os_ ),
-         wiselib_timer_( os_ ),
-         wiselib_debug_( os_ )
-}}}
+::
+  WiselibExampleProcessor::
+  WiselibExampleProcessor()
+     : wiselib_radio_ ( os_ ),
+        wiselib_timer_( os_ ),
+        wiselib_debug_( os_ )
 
 At last, the ShawnOs and DSDV routing must be initialized, and a callback method for received messages is registered:
-{{{
+::
    void
    WiselibExampleProcessor::
    boot( void )
@@ -123,7 +113,7 @@ At last, the ShawnOs and DSDV routing must be initialized, and a callback method
          dsdv_routing_.send( 0, 0, 0 );
       [...]
    }
-
+   
    void
    WiselibExampleProcessor::
    rcv_routing_message( int from, long len, unsigned char* data) 
@@ -132,31 +122,28 @@ At last, the ShawnOs and DSDV routing must be initialized, and a callback method
       INFO( logger(), "Received at node " << owner().id() << " from " << from << " at "
          << owner().world().simulation_round() );
    }
-}}}
-
 
 Compile & Run
 =========
 
-At last, Shawn must be compiled. Change to {{{shawn/buildfiles}}} and call {{{make}}}. When finished successfully, an executable Shawn binary {{{shawn}}} is in the current directory.
+At last, Shawn must be compiled. Change to ``shawn/buildfiles`` and call ``make``. When finished successfully, an executable Shawn binary ``shawn`` is in the current directory.
 
-After the code is compiled, it can be run by, for instance, the following configuration file (just call {{{./shawn -f MYCONFIG}}}):
-{{{
-random_seed action=create filename=.rseed
-
-prepare_world edge_model=list comm_model=disk_graph range=3.5 transm_model=stats_chain
+After the code is compiled, it can be run by, for instance, the following configuration file (just call ``./shawn -f MYCONFIG``):
+::
+  random_seed action=create filename=.rseed
+  
+  prepare_world edge_model=list comm_model=disk_graph range=3.5 transm_model=stats_chain
 chain_transm_model name=reliable
-
-routing_algorithm=dsdv
-rect_world width=80 height=80 count=800 processors=wiselib
-
-simulation max_iterations=25
-
-dump_transmission_stats
-}}}
+  
+  routing_algorithm=dsdv
+  rect_world width=80 height=80 count=800 processors=wiselib
+  
+  simulation max_iterations=25
+  
+  dump_transmission_stats
 
 Then, debug messages like
-{{{
-Received at node 0 from 6 at 21
-}}}
+::
+  Received at node 0 from 6 at 21
+
 should be printed.
