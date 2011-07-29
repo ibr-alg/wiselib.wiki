@@ -1,0 +1,25 @@
+****
+Wiselib School October 2010
+****
+
+Wiselib School October 2010
+=========
+
+In October 2010, we held a Wiselib school in Braunschweig, Germany. All of the material can be found at http://www.ibr.cs.tu-bs.de/alg/winterschool/, but you may start with:
+
+* Development Environment
+
+  - VMware image: [http://www.ibr.cs.tu-bs.de/users/tbaum/wiselib/image/wisebed.z01 part 1], [http://www.ibr.cs.tu-bs.de/users/tbaum/wiselib/image/wisebed.zip part 2]. Contains basic development environment, based on an Xubuntu. Can also be opened with VirtualBox. Wiselib code is a bit out-dated, so you may need to update.
+
+* Presentations
+
+  - [http://www.ibr.cs.tu-bs.de/alg/winterschool/session1-handout.pdf Session 1] Introduction & Preliminaries. Wiselib basics and how to run first application with Shawn.
+  - [http://www.ibr.cs.tu-bs.de/alg/winterschool/session2-handout.pdf Session 2] Wiselib Programming Basics. Structure of Wiselib, relation between algorithms and OS abstraction. C++ and templates.
+  - [http://www.ibr.cs.tu-bs.de/alg/winterschool/session3-handout.pdf Session 3] Combining Algorithms Into Higher-Level Systems. Algorithm development; stackability and interchangeability.
+  - [http://www.ibr.cs.tu-bs.de/alg/winterschool/session4-handout.pdf Session 4] Insight into Wiselib Internals. Applications, delegates, porting the Wiselib to a new platform.
+
+* Hand-on Sessions
+
+  - [http://www.ibr.cs.tu-bs.de/alg/winterschool/handson-wiselibschool10.tgz Hands-on templates] Templates for hands-on sessions to be able to directly start develpment.
+  - [http://www.ibr.cs.tu-bs.de/alg/winterschool/session2_task-handout.pdf Session 2 Task] Task for hand-on session after Session 2.
+  - [http://www.ibr.cs.tu-bs.de/alg/winterschool/session3_task-handout.pdf Session 3 Task] Task for hand-on session after Session 3.
