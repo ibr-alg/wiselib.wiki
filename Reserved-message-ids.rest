@@ -39,13 +39,13 @@ Message IDs:
 * 143-144: Individual Link Metrics
 * 145-146: One Hop Link Metrics
 * 147: Ants Duty Cycling
-* 150-152: LTS Time Sync ('''Conflict with RBS''')
-* 150-151: RBS Time Sync ('''Conflict with LTS''')
+* 150-152: LTS Time Sync (**Conflict with RBS**)
+* 150-151: RBS Time Sync (**Conflict with LTS**)
 * 190-194: Tora Routing
-* 200-201: LMST Topology Control ('''Conflict with FLSS, CBTC''')
-* 200-201: FLSS Topology Control ('''Conflict with LMST, CBTC''')
-* 202-203: Kneigh Topology Control ('''Conflict with CBTC''')
-* 200-203: CBTC Topology Control ('''Conflict with LMST, FLSS, Kneigh''')
+* 200-201: LMST Topology Control (**Conflict with FLSS, CBTC**)
+* 200-201: FLSS Topology Control (**Conflict with LMST, CBTC**)
+* 202-203: Kneigh Topology Control (**Conflict with CBTC**)
+* 200-203: CBTC Topology Control (**Conflict with LMST, FLSS, Kneigh**)
 * 204-205: XTC Topology Control
 * 209-210: Controlled Topology Tree Routing
 * 222: Static Routing
