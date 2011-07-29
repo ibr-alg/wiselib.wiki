@@ -122,7 +122,7 @@ Background Information
 =========
 
 * [[General C++ Issues|Background-General-Cpp]]
-* [[C++-Compiler for Embedded Systems|Background-Cpp_Compiler]] (and their restrictions)
-* [[Sensor Node Hardware|Background-Sensor_Node_Hardware]]
-* [[Sensor Node OSs|Background-Sensor_Node_OSs]] (Information about Contiki, TinyOS, iSense OS, ...)
+* [[C++-Compiler for Embedded Systems|Background-Cpp-Compiler]] (and their restrictions)
+* [[Sensor Node Hardware|Background-Sensor-Node-Hardware]]
+* [[Sensor Node OSs|Background-Sensor-Node-OSs]] (Information about Contiki, TinyOS, iSense OS, ...)
 * [[Delegates|Background-Delegates]] (concept for callback realization without virtual member functions)
