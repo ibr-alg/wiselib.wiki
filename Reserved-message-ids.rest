@@ -5,7 +5,7 @@ Reserved Message IDs
 Stable
 =========
 
-Routing Algorithms:
+Message IDs:
 
 * 100-101: Tree Routing
 * 110-111: DSDV Routing
