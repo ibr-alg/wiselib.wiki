@@ -29,11 +29,11 @@ iSense
 
 Links:
 
- * http://www.coalesenses.de/
+* http://www.coalesenses.de/
 
 ScatterWeb MSB430
 =========
 
 Links:
 
- * http://cst.mi.fu-berlin.de/projects/ScatterWeb/software/index.html
+* http://cst.mi.fu-berlin.de/projects/ScatterWeb/software/index.html
