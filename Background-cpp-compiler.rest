@@ -1,0 +1,68 @@
+****
+C++ Compiler
+****
+
+Compiler
+=========
+
+msp430-g++
+--------------
+
+Links:
+
+* http://mspgcc.sourceforge.net/
+* Wiki with actual information: http://apps.sourceforge.net/mediawiki/mspgcc/index.php?title=MSPGCC_Wiki
+* mspgcc-Manual (html): http://mspgcc.sourceforge.net/manual/
+* mspgcc Manual (pdf): http://www.eecs.harvard.edu/~konrad/projects/motetrack/mspgcc-manual-20031127.pdf
+* Setting Up mspgcc: http://www.mikrocontroller.net/en/mspgcc
+* ScatterWeb Guide for self-compilation: http://cst.mi.fu-berlin.de/projects/ScatterWeb/documentation/dmsb/trunkhtmlgroup__guide.html (can also be used for compiling msp-g++)
+* Spanish description for self-compilation: http://centrallinux.blogspot.com/2007/11/instalando-o-mspgcc-no-linux.html
+* Howto: Texas Instruments MSP-FET430UIF JTAG on Linux: http://people.inf.ethz.ch/muellren/jtagmsp430.html
+* GNU C for MSP 430: http://www.geocities.com/chrisliechti/en/msp430/gcc/index.html
+* Rein virtuelle Methoden in msp-g++: http://www.mikrocontroller.net/topic/85588#new
+* C++-Support with mspgcc: http://www.nabble.com/C%2B%2B-Support-td388688.html#a388688
+* Problems when compiling with msp430-g++: http://www.nabble.com/help-build-c%2B%2B-td2194401.html#a2194401
+* Linking Errors (undefined symbols) after compiling own mspgcc: http://www.nabble.com/linking-problems-in-linux-(undefined-symbols)-td18834672.html
+
+avr-g++
+--------------
+
+Links:
+
+* http://www.avrfreaks.net/index.php?name=PNphpBB2&file=viewtopic&p=410870
+* http://www.roboternetz.de/wissen/index.php/Avr-gcc_und_avrdude_installieren
+* http://www.embeddedrelated.com/usenet/embedded/show/75320-4.php
+* http://www.nongnu.org/avr-libc/user-manual/FAQ.html#faq_cplusplus
+* http://www.avrfreaks.net/index.php?name=PNphpBB2&file=printview&t=59453&start=20
+* http://www.linuxfocus.org/Deutsch/November2004/article352.shtml
+
+ba-elf (iSense)
+--------------
+
+Wasabi (iMote2)
+--------------
+
+Architectures
+=========
+
+AVR
+--------------
+
+Links:
+
+* http://www.atmel.com/dyn/products/product_card.asp?PN=ATmega48
+* http://www.mikrocontroller.net/articles/AVR
+* http://www.myavr.biz/myForum/viewforum.php?f=3&topicdays=0&start=50&sid=e4efa83fc3927cf84fbce8745a9fa4bd
+* http://s-huehn.de/elektronik/avr-prog/avr-prog.htm
+* http://www.linuxfocus.org/common/src2/article352/
+
+MSP430
+--------------
+
+Links:
+
+* http://msp430.info/
+* Yahoo-Group MSP430: http://tech.groups.yahoo.com/group/msp430/
+
+Jennic
+--------------
