@@ -112,7 +112,7 @@ Data representation:
 Other Serialization Libraries:
 
 * `Boost Serialization <http://www.boost.org/doc/libs/1_41_0/libs/serialization/doc/index.html>`_
-* `s11n <http://www.s11n.net/>'_
+* `s11n <http://www.s11n.net/>`_
 
 Floating Point:
 
