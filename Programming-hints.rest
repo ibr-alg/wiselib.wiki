@@ -50,7 +50,7 @@ When **not** implementing a function inside the template class definition, the c
 Using the Radio Facet
 ...................
 
-When using the radio interface, one can take a look into the `radio conceot <http://www.ibr.cs.tu-bs.de/users/tbaum/wiselib/doxygen/testing/html/group__radio__concept.html>`_ to have an overview over all type definitions and methods. E.g., when one wants to enable the ``Radio``, one must just call
+When using the radio interface, one can take a look into the `radio concept <http://www.ibr.cs.tu-bs.de/users/tbaum/wiselib/doxygen/testing/html/group__radio__concept.html>`_ to have an overview over all type definitions and methods. E.g., when one wants to enable the ``Radio``, one must just call
 ::
   radio_->enable_radio();
   [...]
