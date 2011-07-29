@@ -20,5 +20,5 @@ General C++ Issues
 
 Links:
 
- * `Why Not Specialize Function Templates <http://www.gotw.ca/publications/mill17.htm>`_
- * `The direct cost of virtual function calls in C++ <http://portal.acm.org/citation.cfm?id=236369&dl=GUIDE&coll=GUIDE&CFID=54170739&CFTOKEN=80939095>`_
+* `Why Not Specialize Function Templates <http://www.gotw.ca/publications/mill17.htm>`_
+* `The direct cost of virtual function calls in C++ <http://portal.acm.org/citation.cfm?id=236369&dl=GUIDE&coll=GUIDE&CFID=54170739&CFTOKEN=80939095>`_
