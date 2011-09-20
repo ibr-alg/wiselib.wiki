@@ -30,7 +30,7 @@ Wiselib Download & Support
 
 * Virtual Machine (contains compilers for all supported systems - Ubuntu, 6.5GB, ~2GB packed)
 
-  - `Machine contents <https://spreadsheets.google.com/spreadsheet/pub?hl=de&hl=de&key=0AhLyHruAqG0ndDlBcHdEd3Y4SW9XRE9FU3NsNEhRelE&single=true&gid=0&output=html>`_
+  - `Machine contents <https://docs.google.com/spreadsheet/pub?hl=en_US&hl=en_US&key=0AhLyHruAqG0ndDlBcHdEd3Y4SW9XRE9FU3NsNEhRelE&single=true&gid=2&output=html>`_
   - VM v1.1 `.zip <http://www.ibr.cs.tu-bs.de/alg/wisebed/wisebed.zip>`_ (multi-zip archive), alternatively as `rar file <http://www.ibr.cs.tu-bs.de/alg/wisebed/wisebed.rar>`_.
 
 * Anonymous SVN Access (**outdated!**):
