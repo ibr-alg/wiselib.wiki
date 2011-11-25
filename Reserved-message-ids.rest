@@ -27,7 +27,8 @@ Message IDs:
 * 43-45: Modular Clustering
 * 46-48: MaxMinD Clustering
 * 49-50: BGU Clustering
-* 51-53: Free
+* 51: CoAP
+* 52-53: Free
 * 54-59: PLTT Target Tracking
 * 60-64: Remote Uart Protocol
 * 65 : Remote Debug
