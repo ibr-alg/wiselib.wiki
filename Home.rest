@@ -26,6 +26,7 @@ Wiselib Download & Support
 
 * **Mailinglist Subscription:**
 
+  - **Attention! (2012-02-25)**: Currently, we have some problems with the mailing list that will be fixed soon. If you have any questions, you can also write to me (Tobias Baumgartner, ``tbaum@ibr.cs.tu-bs.de``). Thx, and sorry for the inconvenience.
   - Write an empty mail to ``wiselib-subscribe@wisebed.eu``, and confirm as described in the received mail.
 
 * Virtual Machine (contains compilers for all supported systems - Ubuntu, 6.5GB, ~2GB packed)
