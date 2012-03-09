@@ -21,6 +21,10 @@ MSP
 
 We have used the `mspgcc4 <http://mspgcc4.sourceforge.net/#building>`_ (in version 4.4.4 with binutils 2.21) for Wiselib compilation. It must be compiled by the user, but easy-to-use scripts are provided (buildgcc.sh, buildgcc.pl). However, versions up to release 20110213 had problems with templates with too many template arguments (see `mspgcc bugtracker <https://sourceforge.net/tracker/?func=detail&atid=1177287&aid=3177314&group_id=277223>`_ for details). If wanted, a pre-compiled 4.4.4 version can be downloaded `here <http://www.ibr.cs.tu-bs.de/users/tbaum/wiselib/mspgcc-4.4.4.tgz>`_ (compiled on Debian system).
 
+With newer versions, these steps are no longer required. Just follow:
+
+* http://sourceforge.net/apps/mediawiki/mspgcc/index.php?title=Install:fromsource
+
 Atmel
 --------------
 
