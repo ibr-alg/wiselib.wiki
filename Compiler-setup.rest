@@ -40,6 +40,11 @@ We used the gnuarm-buildscript by FU Berlin that can be found here:
 
 * http://ukleos.org/projects/ukleos/repository/revisions/master/changes/tools/toolchains/build_gnuarm.sh
 
-Note that you need to edit the script, and ensure that in method build_gcc() it is compiled for C++ also:
+To also download corresponding GCC-C++ version, add the following to download():
 
+* download_file ftp://ftp.fu-berlin.de/unix/languages/gcc/releases/gcc-${GCC_VER} gcc-g++-${GCC_VER}.tar.bz2 ${GPP_MD5} &&
+
+In method build_gcc(), the file must be extracted, and C++ support must enabled. Add the following:
+
+* tar -xjf ${FILES}/gcc-g++-${GCC_VER}.tar.bz2 &&
 * --enable-languages=c,c++
