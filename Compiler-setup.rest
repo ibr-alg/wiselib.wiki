@@ -31,3 +31,15 @@ A description of how to compile your avr-gcc is given here:
 There is only one parameter that must be changed. When compiling avr-gcc, add "c++" to ``enable-languages``:
 
 * --enable-languages=c,c++
+
+
+ARM
+--------------
+
+We used the gnuarm-buildscript by FU Berlin that can be found here:
+
+* http://ukleos.org/projects/ukleos/repository/revisions/master/changes/tools/toolchains/build_gnuarm.sh
+
+Note that you need to edit the script, and ensure that in method build_gcc() it is compiled for C++ also:
+
+* --enable-languages=c,c++
