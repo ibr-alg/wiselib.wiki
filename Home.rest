@@ -61,7 +61,7 @@ Algorithm Implementations in Wiselib
 Wiselib as Development Framework for Experimentation
 --------------
 * Distributed algorithm engineering for networks of tiny artifacts (Computer Science Review) `paper <http://www.sciencedirect.com/science/journal/15740137>`_,
-* Distributed Self-organized Societies of Tiny Artefacts `book <http://www.lulu.com/product/file-download/distributed-self-organized-societies-of-tiny-artefacts/15746771>`_.
+* Distributed Self-organized Societies of Tiny Artefacts `book <http://www.lulu.com/shop/ioannis-chatzigiannakis-and-paul-spirakis/distributed-self-organized-societies-of-tiny-artefacts%3A/ebook/product-17351459.html>`_.
 
 
 Wiselib Development
