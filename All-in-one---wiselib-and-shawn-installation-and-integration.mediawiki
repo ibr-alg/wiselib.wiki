@@ -62,6 +62,38 @@ WISELIB_PATH=../../..
 
 == Configure Shawn ==
 * If you don't indent to use shawn you can skip this part
+
+The required Wiselib module is already part of Shawn. However, it is possible to add Wiselib examples to Shawn. Therefore, a legacyapps-Folder must be created, which can contain additional modules. The next two sub-sections are optional, but recommended.
+
+=== Creating Legacyapps (Optional!) ===
+First of all, the Wiselib module must be added to Shawn. Since it is not yet part of the official Shawn release, it must be added as a legacy application (described in [http://shawnwiki.coalesenses.com/index.php?title=Extending_basics#Creating_Legacyapps-Directory Shawn Wiki]). Basically, this only requires three steps:
+
+* Create a folder where your Shawn legacy applications should be located (for instance, at shawn/src/legacyapps - in parallel to the existing apps and sys directories)
+* Copy [http://www.ibr.cs.tu-bs.de/users/tbaum/wiselib/legacyapps_init.h legacyapps_init.h] and [http://www.ibr.cs.tu-bs.de/users/tbaum/wiselib/legacyapps_init.cpp legacyapps.cpp] to this newly created folder
+* Go to ``shawn/buildfiles``, call ``ccmake ../src``, and set ``CONFIGURE_LEGACYAPPS`` to ``ON``. Then press "c", "g", and "q".
+
+=== Download Wiselib examples module into Shawn (Optional!) ===
+
+Once the legacyapps folder is created, you can add Wiselib Shawn examples. Optionally (but recommended) check out
+```bash
+ git clone https://github.com/ibr-alg/wiselib/tree/master/apps/shawn_apps/wiselib_examples
+```
+into legacyapps, because it contains examples of how to integrate Wiselib algorithms into own applications.
+
+Afterward, the directory structure should look as follows:
+```bash
+  shawn/src/legacyapps/wiselib_examples
+```
+
+
+
+
+
+
+
+
+
+
 * Goto the shawn/buildfiles directory
 ```bash
 cd ~/shawn/buildfiles
