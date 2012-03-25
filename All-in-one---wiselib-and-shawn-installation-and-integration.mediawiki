@@ -64,6 +64,10 @@ WISELIB_PATH=../../..
 * If you don't indent to use shawn you can skip this part
 
 === Shawn configuration ===
+* Create a folder libraries under shawn directory
+```bash
+mkdir ~/shawn/libraries
+```
 * Goto the shawn/buildfiles directory
 ```bash
 cd ~/shawn/buildfiles
@@ -79,8 +83,8 @@ CONFIGURE_APPS ON
 * Type c
 * Check the status of the following features: 
 ```bash
-MODULE_APPS_EXTERNAL_APPLICATION ON
 MODULE_APPS_EXAMPLES ON
+MODULE_APPS_EXTERNAL_APPLICATION ON
 MODULE_APPS_READINGS ON
 MODULE_APPS_TOPOLOGY ON
 MODULE_APPS_WISELIB ON
