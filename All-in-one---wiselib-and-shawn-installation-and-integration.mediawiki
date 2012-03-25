@@ -156,3 +156,32 @@ make shawn
 ```
 
 == Git Hints & Tips ==
+Due to the fact, during the installation you have modified wiselib repository(and that's the way it meant to be) you must tell git to ignore these files. If you execute
+```bash
+git status
+```
+inside wiselib repository you should receive
+```bash
+# On branch master
+# Untracked files:
+#   (use "git add <file>..." to include in what will be committed)
+#
+#	apps/generic_apps/Makefile.local
+#	apps/pc_apps/timer_test/timer_test
+#	wiselib.stable/config.h
+#	wiselib.testing/config_testing.h
+```
+In order to make git ignore these files you must create a .gitignore file inside the root wiselib directory:
+```bash
+touch ~/wiselib/.gitignore
+```
+Now add these lines in the .gitignore file:
+```bash
+apps/pc_apps/Makefile.base
+apps/generic_apps/Makefile.local
+apps/pc_apps/timer_test/timer_test
+wiselib.stable/config.h
+wiselib.testing/config_testing.h
+.gitignore
+```
+The last line actually says to git to ignore .gitignore file too.
