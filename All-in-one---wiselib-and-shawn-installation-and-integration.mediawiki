@@ -70,7 +70,7 @@ First of all, the Wiselib module must be added to Shawn. Since it is not yet par
 
 * Create a folder where your Shawn legacy applications should be located (for instance, at shawn/src/legacyapps - in parallel to the existing apps and sys directories)
 * Copy [http://www.ibr.cs.tu-bs.de/users/tbaum/wiselib/legacyapps_init.h legacyapps_init.h] and [http://www.ibr.cs.tu-bs.de/users/tbaum/wiselib/legacyapps_init.cpp legacyapps.cpp] to this newly created folder
-* Go to shawn/buildfiles, call ccmake ../src, and set CONFIGURE_LEGACYAPPS to ON. Then press <nowiki> "c", "g", and "q" <\nowiki>.
+* Go to shawn/buildfiles, call ccmake ../src, and set CONFIGURE_LEGACYAPPS to ON. Then press <nowiki> "c", "g", and "q" </nowiki>.
 
 === Download Wiselib examples module into Shawn (Optional!) ===
 
