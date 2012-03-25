@@ -33,14 +33,18 @@ cp ~/wiselib/apps/generic_apps/Makefile.template ~/wiselib/apps/generic_apps/Mak
 ```
 * Edit the wiselib/apps/generic_apps/Makefile.local: Set the WISELIB_BASE and the SHAWN_INCLUDE_DIR to the correct full paths and change the SHAWN_LINK_LIBS
 ```bash
-vim wiselib/apps/generic_apps/Makefile.local
+pico wiselib/apps/generic_apps/Makefile.local
 ```
 ```bash
-export WISELIB_BASE=/full/path/to/wiselib
+export WISELIB_BASE=/home/<username>/wiselib
 ...
-export SHAWN_INCLUDE_DIR=/full/path/to/shawn
+export SHAWN_INCLUDE_DIR=/home/<username>/shawn
 ...
 export SHAWN_LIB_DIR=$(SHAWN_INCLUDE_DIR)/libraries
+...
+#export SHAWN_LINK_LIBS=-rdynamic -lshawnlib -llegacyapps -lapps_exampleslib \
+        -lapps_externalapplib -lshawnlib \
+        -ldl
 ...
 export SHAWN_LINK_LIBS=-rdynamic -lshawnlib -lapps_wiseliblib -lapps_topologylib -lapps_readinglib \
                        -lapps_testbedservicelib -lapps_exampleslib -lapps_externalapplib -lshawnlib \
