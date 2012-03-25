@@ -111,7 +111,7 @@ First of all, the Wiselib module must be added to Shawn. Since it is not yet par
 
 * Create a folder where your Shawn legacy applications should be located (for instance, at shawn/src/legacyapps - in parallel to the existing apps and sys directories)
 ```bash
-mkdir ~/shawn/libraries
+mkdir ~/shawn/src/legacyapps
 ```
 * Copy [http://www.ibr.cs.tu-bs.de/users/tbaum/wiselib/legacyapps_init.h legacyapps_init.h] and [http://www.ibr.cs.tu-bs.de/users/tbaum/wiselib/legacyapps_init.cpp legacyapps.cpp] to this newly created folder
 ```bash
