@@ -42,14 +42,17 @@ export SHAWN_INCLUDE_DIR=/home/<username>/shawn
 ...
 export SHAWN_LIB_DIR=$(SHAWN_INCLUDE_DIR)/libraries
 ...
+#Small example with only basic libs
 #export SHAWN_LINK_LIBS=-rdynamic -lshawnlib -llegacyapps -lapps_exampleslib \
         -lapps_externalapplib -lshawnlib \
         -ldl
 ...
+#Full example with most libs
 export SHAWN_LINK_LIBS=-rdynamic -lshawnlib -lapps_wiseliblib -lapps_topologylib -lapps_readinglib \
                        -lapps_testbedservicelib -lapps_exampleslib -lapps_externalapplib -lshawnlib \
                        -ldl -lboost_date_time-mt -lboost_thread-mt -lapps_wisemllib
 ```
+As seen above, you '''comment''' the small example export and '''uncomment''' the full example export.
 
 == Configure Shawn ==
 * Goto the shawn/buildfiles directory
