@@ -18,17 +18,18 @@ svn co https://shawn.svn.sourceforge.net/svnroot/shawn
 ```
 
 == Configure Wiselib ==
-* Copy wiselib/wiselib.stable/std_config.h to config.h
+* The rest assume that you have downloaded wiselib in folder /home/<username>/wiselib. If not change the commands bellow approprietly.
+* Copy std_config.h to config.h
 ```bash
-cp wiselib/wiselib.stable/std_config.h wiselib/wiselib.stable/config.h
+cp ~/wiselib/wiselib.stable/std_config.h ~/wiselib/wiselib.stable/config.h
 ```
-* Copy wiselib/wiselib.testing/std_config_testing.h to config_testing.h
+* Copy std_config_testing.h to config_testing.h
 ```bash
-cp wiselib/wiselib.testing/std_config_testing.h config_testing.h
+cp ~/wiselib/wiselib.testing/std_config_testing.h ~/wiselib/wiselib.testing/config_testing.h
 ```
 * Copy wiselib/apps/generic_apps/Makefile.template to wiselib/apps/generic_apps/Makefile.local
 ```bash
-cp wiselib/apps/generic_apps/Makefile.template wiselib/apps/generic_apps/Makefile.local
+cp ~/wiselib/apps/generic_apps/Makefile.template ~/wiselib/apps/generic_apps/Makefile.local
 ```
 * Edit the wiselib/apps/generic_apps/Makefile.local: Set the WISELIB_BASE and the SHAWN_INCLUDE_DIR to the correct full paths and change the SHAWN_LINK_LIBS
 ```bash
