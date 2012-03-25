@@ -119,7 +119,11 @@ mkdir ~/shawn/src/legacyapps
 ```bash
 wget http://www.ibr.cs.tu-bs.de/users/tbaum/wiselib/legacyapps_init.h http://www.ibr.cs.tu-bs.de/users/tbaum/wiselib/legacyapps_init.cpp
 ```
-* Go to shawn/buildfiles, call ccmake ../src, and set CONFIGURE_LEGACYAPPS to ON. Then press <nowiki> "c", "g", and "q" </nowiki>.
+* Go to shawn/buildfiles, call ccmake ../src, and set LEGACYAPPS_PATH
+```bash
+LEGACYAPPS_PATH=/home/<username>/shawn/src/legacyapps
+```
+Then press <nowiki> "c" </nowiki>. Then a new option will appear, CONFIGURE_LEGACYAPPS. Set this option to on and then press <nowiki> "c", "g", and "q" </nowiki>.
 
 === Download Wiselib examples module into Shawn (Optional!) ===
 
