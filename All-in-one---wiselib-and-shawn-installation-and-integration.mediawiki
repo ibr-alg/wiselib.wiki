@@ -123,7 +123,9 @@ wget http://www.ibr.cs.tu-bs.de/users/tbaum/wiselib/legacyapps_init.h http://www
 ```bash
 LEGACYAPPS_PATH=/home/<username>/shawn/src/legacyapps
 ```
-Then press <nowiki> "c" </nowiki>. Then a new option will appear, CONFIGURE_LEGACYAPPS. Set this option to on and then press <nowiki> "c", "g", and "q" </nowiki>.
+Then press <nowiki> "c" </nowiki>. Then a new option will appear, CONFIGURE_LEGACYAPPS. Set this option to ON and then press <nowiki> "c", "g", and "q" </nowiki>.
+
+* To finish this step you must run make again.
 
 === Download Wiselib examples module into Shawn (Optional!) ===
 
