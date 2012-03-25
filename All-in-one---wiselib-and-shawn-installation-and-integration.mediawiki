@@ -110,6 +110,9 @@ LIBRARY_OUTPUT_PATH=/home/<username>/shawn/libraries
 First of all, the Wiselib module must be added to Shawn. Since it is not yet part of the official Shawn release, it must be added as a legacy application (described in [http://shawnwiki.coalesenses.com/index.php?title=Extending_basics#Creating_Legacyapps-Directory Shawn Wiki]). Basically, this only requires three steps:
 
 * Create a folder where your Shawn legacy applications should be located (for instance, at shawn/src/legacyapps - in parallel to the existing apps and sys directories)
+```bash
+mkdir ~/shawn/libraries
+```
 * Copy [http://www.ibr.cs.tu-bs.de/users/tbaum/wiselib/legacyapps_init.h legacyapps_init.h] and [http://www.ibr.cs.tu-bs.de/users/tbaum/wiselib/legacyapps_init.cpp legacyapps.cpp] to this newly created folder
 ```bash
 wget http://www.ibr.cs.tu-bs.de/users/tbaum/wiselib/legacyapps_init.h http://www.ibr.cs.tu-bs.de/users/tbaum/wiselib/legacyapps_init.cpp
