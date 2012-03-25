@@ -154,3 +154,5 @@ make shawn
 ```bash
 ./example_app -f test.conf
 ```
+
+== Git Hints & Tips ==
