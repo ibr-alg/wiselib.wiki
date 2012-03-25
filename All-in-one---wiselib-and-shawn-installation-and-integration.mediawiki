@@ -55,7 +55,7 @@ export SHAWN_LINK_LIBS=-rdynamic -lshawnlib -lapps_wiseliblib -lapps_topologylib
 As seen above, you '''comment''' the small example export and '''uncomment''' the full example export. 
 
 * Now you should be able to use wiselib. Keep in mind that we have not set up shawn yet. To test that wiselib works navigate to apps/pc_apps/timer_test and hit make. Then by running timer_test you should receive<nowiki> "It's time!" </nowiki>message.
-:: As of 25-03-2012 there was a tiny bug in the file apps/pc_apps/Makefile.base. Make sure in that file that there is:
+** As of 25-03-2012 there was a tiny bug in the file apps/pc_apps/Makefile.base. Make sure in that file that there is:
 ```bash
 WISELIB_PATH=../../..
 ```
