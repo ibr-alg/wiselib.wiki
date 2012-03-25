@@ -1,5 +1,11 @@
 == Introduction ==
-This guide was created to help programmers and mostly users to use Wiselib and shawn. Although this repo is about wiselib, shawn is a powerful simulator that helps a lot when you want to simulate algorithms you create in wiselib.
+This tutorial was created to help programmers and mostly users to use Wiselib and shawn. Although this repo is about wiselib, shawn is a powerful simulator that helps a lot when you want to simulate algorithms you create in wiselib, thus installation and configuration guide is included. The tutorial is based on the following outdated guides:
+[[https://github.com/CEID-DS/cbox/wiki/Installing-Wiselib-%26-shawn]]
+[[https://github.com/ibr-alg/wiselib/wiki/Direct-integration-shawn-application]]
+[[https://github.com/ibr-alg/wiselib/wiki/Config-files]]
+[[http://www.ceid.upatras.gr/courses/katanemhmena/ds2/images/files10-11/wiselib.pdf]] (in greek)
+
+Obviously most credits go to these authors.
 
 == Requirements ==
 Although this guide was tested under lubuntu environment, it should work for any linux based machine(and also in windows under cygwin but it's not recommended). You should have installed git and svn. In debian based distros you can install them by typing:
