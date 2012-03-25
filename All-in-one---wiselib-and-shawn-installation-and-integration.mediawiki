@@ -18,7 +18,7 @@ svn co https://shawn.svn.sourceforge.net/svnroot/shawn
 ```
 
 == Configure Wiselib ==
-* The rest assume that you have downloaded wiselib and shawn in folder /home/<username>/wiselib. If its not the case, please change the commands bellow approprietly.
+* The rest assume that you have downloaded wiselib and shawn in folder /home/<username>/wiselib and /home/<username>/shawn respectively. If its not the case, please change the commands bellow approprietly.
 * Copy std_config.h to config.h
 ```bash
 cp ~/wiselib/wiselib.stable/std_config.h ~/wiselib/wiselib.stable/config.h
@@ -61,9 +61,10 @@ WISELIB_PATH=../../..
 ```
 
 == Configure Shawn ==
+* If you don't indent to use shawn you can skip this part
 * Goto the shawn/buildfiles directory
 ```bash
-cd /full/path/to/shawn/buildfiles
+cd ~/shawn/buildfiles
 ```
 * Execute: ccmake ../src
 * Type c
