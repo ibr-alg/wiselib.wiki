@@ -10,7 +10,7 @@ Obviously most credits go to these authors.
 == Requirements ==
 Although this guide was tested under lubuntu environment, it should work for any linux based machine(and also in windows under cygwin but it's not recommended). You should have installed git and svn. In debian based distros you can install them by typing:
 ```bash
-sudo apt-get install git subversion
+sudo apt-get install git subversion build-essential build-cmake cmake-curses-gui libboost-thread-dev libcgal-dev freeglut3-dev libboost-regex-dev libboost-system-dev
 ```
 
 == Download Wiselib and Shawn ==
