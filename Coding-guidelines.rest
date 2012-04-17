@@ -184,7 +184,7 @@ To separate one method implementation against the other, there is a delimiter be
 
 Using Astyle
 --------------
-The following options of `astyle <http://astyle.sourceforge.net/>`_ might help you to reformat sourcees according to some of the guidelines above.
+The following options of `astyle <http://astyle.sourceforge.net/>`_ might help you to reformat sources according to some of the guidelines above.
 
 Put brackets on single lines:
 
@@ -202,6 +202,7 @@ Indent with with 3 spaces per indentation level
 
 * ``--indent=spaces=3``
 
+The following discussion on the mailing list might also prove to be useful http://www.ibr.cs.tu-bs.de/pipermail/wiselib/2012-April/000060.html
 
 Naming
 --------------
