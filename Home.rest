@@ -97,6 +97,7 @@ First Steps
 Tutorials
 --------------
 
+* [[Wiselib Einführung - German Wiselib Introduction Slides]]
 * [[Wiselib School - Slides and Source Code|Tutorials-Wiselib-School]]
 * [[Programming Hints]]
 * [[All-in-one - Wiselib and Shawn installation and integration]]
