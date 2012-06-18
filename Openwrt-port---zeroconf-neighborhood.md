@@ -4,6 +4,7 @@
 After you managed to flash OpenWrt on your router, you should install a couple of libraries.
 
 `opkg install libavahi`
+
 `opkg install uclibcxx`
 
 You might also need to install `libpthread librt libgdbm libdaemon`.
@@ -16,7 +17,9 @@ Don't forget to change the target system!
 * [OpenWrt port](https://github.com/rraf/wiselib)
 
 `git clone git://github.com/rraf/wiselib.git`
+
 `cd wiselib`
+
 `git checkout openwrt`
 
 Edit `wiselib.testing/external_interface/openwrt/openwrt_types.h` to make sure you use the right interface for your device.
@@ -38,6 +41,7 @@ You can also compile and run it for the PC.
 Run one instance on your router, and a few on your LAN PCs. Alternatively if you already have avahi installed on your PC you can just publish services and see how the neighborhood is populated.
 
 `sudo apt-get install avahi-utils`
+
 `avahi-publish -s "Service name" _wiselib._udp 1337`
 
 At this point you should be notified on the router that a new node has joined the neighborhood. Kill `avahi-publish` and see how the node disappears.
