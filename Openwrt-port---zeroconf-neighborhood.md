@@ -60,6 +60,7 @@ At this point you should be notified on the router that a new node has joined th
 **Bugs/Patches**
 
 The OpenWrt port resides in `wiselib.testing/external_interface/openwrt/`.
+
 The Zeroconf based neighborhood resides in `wiselib.testing/algorithms/neighbor_discovery/echo_avahi.h`
 
 Please submit bug reports here https://github.com/rraf/wiselib/issues
