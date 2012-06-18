@@ -2,15 +2,15 @@
 
 * [OpenWrt suppored router](http://wiki.openwrt.org/toh/start). 
 
-Should work even on 2.4 Linux kernel.
+If there's support for your router go with the [Backfire](http://backfire.openwrt.org/10.03.1/) release. The 2.4 kernel will do just fine. 
 
-After you managed to flash OpenWrt on your router, you should install a couple of libraries.
+After you managed to flash OpenWrt on your router, you should install a couple of libraries:
 
 `opkg install libavahi`
 
 `opkg install uclibcxx`
 
-You might also need to install `libpthread librt libgdbm libdaemon`.
+You might also need to install `libpthread` `librt` `libgdbm` `libdaemon`.
 
 ***
 
