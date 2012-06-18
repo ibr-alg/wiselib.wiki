@@ -134,3 +134,9 @@ Background Information
 * [[Sensor Node Hardware|Background-Sensor-Node-Hardware]]
 * [[Sensor Node OSs|Background-Sensor-Node-OSs]] (Information about Contiki, TinyOS, iSense OS, ...)
 * [[Delegates|Background-Delegates]] (concept for callback realization without virtual member functions)
+
+
+GSoC 2012
+=========
+
+* [[OpenWrt Port + Zeroconf Neighborhood]]
