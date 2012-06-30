@@ -14,7 +14,7 @@
 
 `git checkout android`
 
-Edit `wiselib.testing/external_interface/android/android_types.h` to make sure you use the right interface for your device. You can use [OS Monitor](https://play.google.com/store/apps/details?id=com.eolwral.osmonitor] to see which is your wireless interface.
+Edit `wiselib.testing/external_interface/android/android_types.h` to make sure you use the right interface for your device. You can use [OS Monitor](https://play.google.com/store/apps/details?id=com.eolwral.osmonitor) to see which is your wireless interface.
 
 `cd apps/android_apps/jni`
 
