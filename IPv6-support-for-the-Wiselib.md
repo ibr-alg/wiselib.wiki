@@ -2,6 +2,8 @@
 
 This is a short documentation and tutorial for the IPv6 protocol stack which was implemented to The Wiselib under the **Google Summer of Code 2012** project.
 
+The implementation is almost finished at the moment. It will be completed and fully tested during the autumn.
+
 [The repository of the source code and the example application](https://github.com/GDanii/wiselib-6LoWPAN)
 
 The protocol stack has an exact layer structure as you can see in the figure. The main file of the implementation contains the IPv6Stack, this is the only file which has to be included to an application which uses the IPv6 communication, and the layers can be accessed through this class.
