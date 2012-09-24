@@ -66,6 +66,10 @@ As seen above, you '''comment''' the small example export and '''uncomment''' th
 * If you don't indent to use shawn you can skip this part
 
 === Shawn configuration ===
+
+'''Attention:''' There is currently an issue with building shawn with BUILD_SINGLE_LIB set to ON,
+see https://github.com/ibr-alg/wiselib/issues/30 for details.
+
 * Create a folder libraries under shawn directory
 ```bash
 mkdir ~/shawn/libraries
