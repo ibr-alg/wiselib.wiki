@@ -1,12 +1,6 @@
 ****
 Home
 ****
-We are participating in Google Summer of Code 2012!
-=========
-
-.. .. image:: http://www.google-melange.com/soc/content/2-0-20120317/images/v2/gsoc/logo/banner-gsoc2012.png
-
-We are happy to announce that the Wiselib project has been accepted by Google for the Summer of Code 2012 as a mentoring organization (http://www.google-melange.com/gsoc/org/google/gsoc2012/wiselib). We would like to invite students interested in wireless communication, sensor networks and/or micro controller programming to get in touch with us and discuss possible projects for GSoC applications. All the  necessary information as well as project ideas can be found at our GSoC project site http://www.wiselib.org/gsoc/. We’re looking forward to hearing from you.
 
 What is the Wiselib?
 =========
