@@ -31,6 +31,9 @@ The routing was not part of the project. Because of this, only a SimpleQueryable
 ## Tutorial
 This is a sort section for the easier usage of the IPv6 stack in the Wiselib.
 
+### Debug messages
+The debug messages can be enabled for the different layers in the: wiselib.testing/config_testing.h
+
 ### Initialization
 The ipv6_stack.h file contains the instances of the layers. This file must be included into the application:
 
@@ -42,9 +45,11 @@ The template parameters are the following:
 
 An IPv6 address type is also needed which could be used as:
 
-`#include "algorithms/6lowpan/ipv6_address.h"`
-
 `typedef wiselib::IPv6Address<Radio, Os::Debug> IPv6Address_t;`
+
+The UDP socket type:
+
+`typedef wiselib::UDPSocket<IPv6Address_t> UDPSocket_t;`
 
 The stack must be initialized in the init function of the application:
 
@@ -60,13 +65,13 @@ An echo request could be sent with the public ping function of the ICMPv6 layer 
 
 **UDP message**
 
-For UDP messages a socket must be opened on both side of the communication. The `add_socket` function of the UDP layer deals with this, for example:
+The application can open a UDP port with the following command:
 
-`int my_number = ipv6_stack_.udp.add_socket( 10, 10, destinationaddr, callback_id_udp );`
+`ipv6_stack_.udp.listen( 61617, callback_id );`
 
-The returned number is important because at sending, this must be set as destination. The payload is a byte array.
-
-`ipv6_stack_.udp.send( my_number, sizeof(mypayload), mypayload );`
+The application must create a socket and use this for outgoing UDP datagrams: 
+`UDPSocket_t my_socket = UDPSocket_t( 61616, 61617, destinationaddr );`
+`ipv6_stack_.udp.send(my_socket,sizeof(mypayload),mypayload);`
 
 **Other messages**
 
