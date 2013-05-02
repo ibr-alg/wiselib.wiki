@@ -82,6 +82,7 @@ First Steps
 * [[Supported Platforms]]
 * [[Compiler Setup]]
 * [[Coding Guidelines]]
+* [[Implemented algorithms, protocols|Implemented-algorithms,-protocols]]
 * [[Basic Rules for Algorithm Development]]
 * Wiselib Application Development - Examples of how to integrate an algorithm in an application
 
