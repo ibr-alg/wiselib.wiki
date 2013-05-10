@@ -1,16 +1,17 @@
-# Documentation for the 6LoWPAN implementation
+]# Documentation for the 6LoWPAN implementation
 
 This is a short documentation and tutorial for the IPv6 protocol stack which was implemented to The Wiselib under the **Google Summer of Code 2012** project.
 
-The implementation is almost finished at the moment. It will be completed and fully tested during the autumn.
-
-[The repository of the source code and the example application](https://github.com/GDanii/wiselib-6LoWPAN)
+[[Further documentation (BSc thesis)|http://www.mendeley.com/profiles/daniel-gehberger/]]
 
 The protocol stack has an exact layer structure as you can see in the figure. The main file of the implementation contains the IPv6Stack, this is the only file which has to be included to an application which uses the IPv6 communication, and the layers can be accessed through this class.
 
 ![IPV6 stack](http://danii.jumper.hu/~tinyos/stack_image_for_wiselib_wiki.png)
 
 On the top of the stack the UDP and the ICMPv6 protocols were implemented as transport layers. The user can communicate with the public functions of these protocols. Under the transport layer, the IPv6 layer could be found which works with standard IPv6 packages. Because of this, it is much easier to implement and use different lower layers, the headers could be compressed (6LoWPAN) or the whole packet could be sent without modification (Uart).  In the Wiselib multiple interfaces must be supported. At the moment there are two of them: radio and uart, but the implementation is prepared for easy integration of new ones. Between the IPv6 and the concrete interfaces, there is a manager called InterfaceManager which is responsible for the connectivity of these. The most important interface is the radio. For better and more efficient IPv6 communication the 6LoWPAN adaptation layer stands between the HW Radio and the IPv6. This layer compresses the header of the IPv6 and UDP layers, deals with fragmentation because of the short message support of the 802.15.4 and in mesh-under routing mode the routing is also in this layer. With the uart interface a sensor mote can send and receive information from the 'non-sensor world'. In the stack an UartRadio cares the handling of the HW uart. It receives the information, reserves an IPv6 packet for it and forwards it to the IPv6 layer. For neighbor discovery it provides a special function for border router configuration.
+
+[[Serial Line IP PC side tool|https://github.com/GDanii/Wiselib-TunSLIP6]]
+[[SLIP documentation (Report)|http://www.mendeley.com/profiles/daniel-gehberger/]]
 
 The implementation has some other files (classes) for data structures and subsidiary functions. 
 
