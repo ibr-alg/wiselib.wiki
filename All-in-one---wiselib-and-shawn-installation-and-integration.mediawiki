@@ -8,7 +8,7 @@ This tutorial was created to help programmers and mostly users to use Wiselib an
 Obviously most credits go to these authors.
 
 == Requirements ==
-Although this guide was tested under lubuntu environment, it should work for any linux based machine(and also in windows under cygwin but it's not recommended). You should have installed git and svn. In debian based distros you can install them by typing:
+Although this guide was tested under lubuntu environment, it should work for any linux based machine(and also in windows under cygwin but it's not recommended). You should have installed git. In debian based distros you can install them by typing:
 ```bash
 sudo apt-get install git subversion build-essential build-cmake cmake-curses-gui libboost-thread-dev libcgal-dev freeglut3-dev libboost-regex-dev libboost-system-dev
 ```
@@ -20,7 +20,7 @@ git clone https://github.com/ibr-alg/wiselib.git
 ```
 * Download shawn: 
 ```bash
-svn co https://shawn.svn.sourceforge.net/svnroot/shawn
+git clone https://github.com/itm/shawn.git
 ```
 
 == Configure Wiselib ==
