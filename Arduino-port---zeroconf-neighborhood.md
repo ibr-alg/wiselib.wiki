@@ -4,7 +4,7 @@
 
 The Wiring library provided with the Arduino environment is too big for usage with Wiselib, so you'll need to use my fork.
 
-`git clone git://github.com/rraf/Arduino.git`
+`git clone git://github.com/ibr-alg/Arduino.git`
 `cd Arduino`
 `git checkout lite`
 
