@@ -1,7 +1,3 @@
-# Coding Guidelines
-
-## Coding Guidelines
-
 
 This section contains the general coding guidelines for Wiselib development. The following lines illustrate the basic idea of our coding style by a simple example class template, but the next sections also describe our style in more detail.
 
