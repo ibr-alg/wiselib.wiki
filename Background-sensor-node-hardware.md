@@ -1,9 +1,7 @@
-****
-Sensor Node Hardware
-****
+## Sensor Node Hardware
 
-iMote2
-=========
+### iMote2
+
 
 Links:
 
@@ -18,21 +16,18 @@ Explicitly TinyOS:
  
 * http://docs.tinyos.net/index.php/T2_on_Imote2
 
-MicaZ
-=========
+### MicaZ
 
-TelosB/Tmote Sky
-=========
 
-iSense
-=========
+### TelosB/Tmote Sky
+
+### iSense
 
 Links:
 
 * http://www.coalesenses.de/
 
-ScatterWeb MSB430
-=========
+### ScatterWeb MSB430
 
 Links:
 
