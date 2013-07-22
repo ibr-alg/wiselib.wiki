@@ -1,5 +1,3 @@
-#Reserved Message IDs
-
 
 Usage:
  * For free ranges of IDs, leave a blank row by putting ".."
