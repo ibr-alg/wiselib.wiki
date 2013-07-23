@@ -1,25 +1,19 @@
-****
-Home
-****
 
+## We are participating in Google Summer of Code 2013!
 
-We are participating in Google Summer of Code 2013!
-=========
-We are happy to announce that the Wiselib project has been accepted by Google for the Summer of Code 2013 as a `mentoring organization <http://www.google-melange.com/gsoc/org/google/gsoc2013/wiselib>`_. We would like to invite students interested in wireless communication, sensor networks and/or micro controller programming to get in touch with us and discuss possible projects for GSoC applications. All the necessary information as well as project ideas can be found at our `GSoC project site <http://www.wiselib.org/gsoc/>`_. We’re looking forward to hearing from you.
+We are happy to announce that the Wiselib project has been accepted by Google for the Summer of Code 2013 as a [mentoring organization](http://www.google-melange.com/gsoc/org/google/gsoc2013/wiselib). We would like to invite students interested in wireless communication, sensor networks and/or micro controller programming to get in touch with us and discuss possible projects for GSoC applications. All the necessary information as well as project ideas can be found at our [GSoC project site](http://www.wiselib.org/gsoc/). We’re looking forward to hearing from you.
 
-.. image:: https://raw.github.com/wiki/ibr-alg/wiselib/soc-logo-google-color.jpg
+![gsocimage](https://raw.github.com/wiki/ibr-alg/wiselib/soc-logo-google-color.jpg)
 
-What is the Wiselib?
-=========
+## What is the Wiselib?
 
-The Wiselib is an algorithms library for networked embedded devices. It contains various algorithm classes (for instance, localization or routing) that can be compiled for several platforms such as iSense or Contiki, or the sensor network simulator `Shawn <http://shawn.sf.net>`_. It is completely written in C++, and uses templates in the same way as `Boost <http://www.boost.org>`_ and `CGAL <http://www.cgal.org>`_. This makes it possible to write generic and platform independent code that is very efficiently compiled for the various platforms.
+The Wiselib is an algorithms library for networked embedded devices. It contains various algorithm classes (for instance, localization or routing) that can be compiled for several platforms such as iSense or Contiki, or the sensor network simulator [Shawn](http://shawn.sf.net). It is completely written in C++, and uses templates in the same way as [Boost](http://www.boost.org) and [CGAL](http://www.cgal.org). This makes it possible to write generic and platform independent code that is very efficiently compiled for the various platforms.
 
 We provide easy-to-use interfaces to the OS, which simplifies the development process and decreases the need for dealing with low-level functionality of specific hardware platforms. Algorithms can even be run in a simulation environment first (for debugging purposes, for example), and then compiled for real hardware platforms without changing a single line of algorithm code.
 
 Algorithms can be directly integrated in your application. For example, when developing an application for iSense that collects sensor data values, a Wiselib routing algorithm can be used to route the data to a sink. Another scenario are pure Wiselib applications: We provide an own `application_main` that is called by Wiselib code, and you can integrate algorithm implementations there. The advantage is that these applications can be compiled for any supported platform, without changing a single line of code (instead, just makefile targets).
 
-Wiselib Download & Support
-=========
+## Wiselib Download & Support
 
 * **Anonymous github Access:**
 
@@ -27,8 +21,8 @@ Wiselib Download & Support
 
 * **Download zipped archive:**
 
-  - `Wiselib Source (tgz) <http://www.ibr.cs.tu-bs.de/users/tbaum/wiselib/wiselib.tgz>`_ - *2011-07-20*
-  - `Wiselib Source (zip) <http://www.ibr.cs.tu-bs.de/users/tbaum/wiselib/wiselib.zip>`_ - *2011-07-20*
+  - [Wiselib Source (tgz)](http://www.ibr.cs.tu-bs.de/users/tbaum/wiselib/wiselib.tgz>) - *2011-07-20*
+  - [Wiselib Source (zip)](http://www.ibr.cs.tu-bs.de/users/tbaum/wiselib/wiselib.zip>) - *2011-07-20*
 
 * **Mailinglist Subscription:**
 
@@ -37,8 +31,8 @@ Wiselib Download & Support
 
 * Virtual Machine (contains compilers for all supported systems - Ubuntu, 6.5GB, ~2GB packed)
 
-  - `Machine contents <https://docs.google.com/spreadsheet/pub?hl=en_US&hl=en_US&key=0AhLyHruAqG0ndDlBcHdEd3Y4SW9XRE9FU3NsNEhRelE&single=true&gid=2&output=html>`_
-  - VM v1.1 `.zip <http://www.ibr.cs.tu-bs.de/alg/wisebed/wisebed.zip>`_ (zip archive), alternatively as `rar file <http://www.ibr.cs.tu-bs.de/alg/wisebed/wisebed.rar>`_.
+  - [Machine contents](https://docs.google.com/spreadsheet/pub?hl=en_US&hl=en_US&key=0AhLyHruAqG0ndDlBcHdEd3Y4SW9XRE9FU3NsNEhRelE&single=true&gid=2&output=html)
+  - VM v1.1 [.zip](http://www.ibr.cs.tu-bs.de/alg/wisebed/wisebed.zip) (zip archive), alternatively as [rar file](http://www.ibr.cs.tu-bs.de/alg/wisebed/wisebed.rar).
 
 * Anonymous SVN Access (**outdated!**):
 
@@ -46,37 +40,33 @@ Wiselib Download & Support
   - ``https://svn.itm.uni-luebeck.de/wisebed/wiselib/tags/2011-07-19-github`` (*tag made directly before moving to github*)
 
 
-Wiselib Papers and Presentations
-=========
+## Wiselib Papers and Presentations
 
-Wiselib Design
---------------
-* Wiselib: A Generic Algorithm Library for Heterogeneous Sensor Networks (EWSN2010) `paper <http://arxiv.org/abs/1101.3067>`_, `slides <http://www.ibr.cs.tu-bs.de/users/tbaum/paper/2010-02-ewsn-wiselib.ppt>`_.
+### Wiselib Design
 
-Algorithm Implementations in Wiselib
---------------
-* Topology control algorithms in WISELIB (ICSE2010) `paper <http://portal.acm.org/citation.cfm?id=1809111.1809118>`_,
-* A Protocol for Self-Synchronized Duty-Cycling in Sensor Networks: Generic Implementation in Wiselib (MSN10) `paper <http://arxiv.org/abs/1010.4385>`_,
-* Distributed Game-Theoretic Vertex Coloring (OPODIS'10) `paper <http://www.springerlink.com/index/4062434442L7360R.pdf>`_,
-* Bridging the Gap between Simulated Sensor Nodes and the Real World (REALWSN10) `paper <http://www.springerlink.com/content/v475321590823640/>`_.
+* Wiselib: A Generic Algorithm Library for Heterogeneous Sensor Networks (EWSN2010) [paper](http://arxiv.org/abs/1101.3067), [slides](http://www.ibr.cs.tu-bs.de/users/tbaum/paper/2010-02-ewsn-wiselib.ppt).
 
-Wiselib as Development Framework for Experimentation
---------------
-* Distributed algorithm engineering for networks of tiny artifacts (Computer Science Review) `paper <http://www.sciencedirect.com/science/journal/15740137>`_,
-* Distributed Self-organized Societies of Tiny Artefacts `book <http://www.lulu.com/shop/ioannis-chatzigiannakis-and-paul-spirakis/distributed-self-organized-societies-of-tiny-artefacts%3A/ebook/product-17351459.html>`_.
+### Algorithm Implementations in Wiselib
+
+* Topology control algorithms in WISELIB (ICSE2010) [paper](http://portal.acm.org/citation.cfm?id=1809111.1809118),
+* A Protocol for Self-Synchronized Duty-Cycling in Sensor Networks: Generic Implementation in Wiselib (MSN10) [paper](http://arxiv.org/abs/1010.4385),
+* Distributed Game-Theoretic Vertex Coloring (OPODIS'10) [paper](http://www.springerlink.com/index/4062434442L7360R.pdf),
+* Bridging the Gap between Simulated Sensor Nodes and the Real World (REALWSN10) [paper](http://www.springerlink.com/content/v475321590823640/).
+
+### Wiselib as Development Framework for Experimentation
+
+* Distributed algorithm engineering for networks of tiny artifacts (Computer Science Review) [paper](http://www.sciencedirect.com/science/journal/15740137),
+* Distributed Self-organized Societies of Tiny Artefacts [book](http://www.lulu.com/shop/ioannis-chatzigiannakis-and-paul-spirakis/distributed-self-organized-societies-of-tiny-artefacts%3A/ebook/product-17351459.html).
 
 
-Wiselib Development
-=========
+## Wiselib Development
 
-Introduction
---------------
+### Introduction
 
 * [[Basic Design Components|Basic-Design-Components]]
 * [[C++ Usage: *Dos and Dont's* within the Wiselib|Cpp-Usage]]
 
-First Steps
---------------
+### First Steps
 
 * **Important:** [[Copy std_config*.h to config*.h|Config-Files]]
 * [[Supported Platforms]]
@@ -96,40 +86,34 @@ First Steps
   - [[iSense Wiselib Application|Direct-Integration-iSense-Application]] (Direct integration in iSense applications)
   - [[Shawn Wiselib Application|Direct-Integration-Shawn-Application]] (Direct integration in Shawn processor)
 
-Tutorials
---------------
+### Tutorials
 
-* `Wiselib Einführung - German Wiselib Introduction Slides <http://www.wiselib.org/va.pdf>`__
+* [Wiselib Einführung - German Wiselib Introduction Slides](http://www.wiselib.org/va.pdf)
 * [[Wiselib School - Slides and Source Code|Tutorials-Wiselib-School]]
 * [[Programming Hints]]
 * [[All-in-one - Wiselib and Shawn installation and integration]]
 
-Advanced Topics
---------------
+### Advanced Topics
 
 * [[Callbacks|Advanced-Topics-Callbacks]]
 * [[Message Delivery in Heterogeneous Networks|Advanced-Topics-Message-Delivery]]
 
 
-Wiselib Design
-=========
+## Wiselib Design
 
-Concepts and Models
---------------
+### Concepts and Models
 
 Wiselib Design (concepts and models) is documented as Doxygen documentation. Follow the link for details:
 
-* `Wiselib Design <http://www.ibr.cs.tu-bs.de/users/tbaum/wiselib/doxygen/testing/html/index.html>`_ (Doxygen generated Documentation)
-* `Backup Wiselib Concepts <http://www.wiselib.org/wiki/design/backup>`_ (old Wiki-based documentation)
+* [Wiselib Design](http://www.ibr.cs.tu-bs.de/users/tbaum/wiselib/doxygen/testing/html/index.html) (Doxygen generated Documentation)
+* [Backup Wiselib Concepts](http://www.wiselib.org/wiki/design/backup) (old Wiki-based documentation)
 
-Message ID Allocation
---------------
+### Message ID Allocation
 
 * [[Reserved Message IDs]]
 
 
-Background Information
-=========
+## Background Information
 
 * [[General C++ Issues|Background-General-Cpp]]
 * [[C++-Compiler for Embedded Systems|Background-Cpp-Compiler]] (and their restrictions)
@@ -138,8 +122,7 @@ Background Information
 * [[Delegates|Background-Delegates]] (concept for callback realization without virtual member functions)
 
 
-GSoC 2012
-=========
+## GSoC 2012
 
 * [[OpenWrt Port + Zeroconf Neighborhood]]
 * [[Android Port + Zeroconf Neighborhood]]
