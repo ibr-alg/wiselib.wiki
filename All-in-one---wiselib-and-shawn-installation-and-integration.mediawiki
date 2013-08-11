@@ -12,6 +12,12 @@ Although this guide was tested under lubuntu environment, it should work for any
 ```bash
 sudo apt-get install git subversion build-essential build-cmake cmake-curses-gui libboost-thread-dev libcgal-dev freeglut3-dev libboost-regex-dev libboost-system-dev
 ```
+Some debian systems may complain of not being able to find libcgal-dev. In such case, you need to add the following 
+```bash
+deb ftp://ftp.mpi-sb.mpg.de/pub/outgoing/CGAL/debian squeeze main contrib non-free
+deb-src ftp://ftp.mpi-sb.mpg.de/pub/outgoing/CGAL/debian squeeze main contrib non-free
+```
+to your `/etc/apt/sources.list` and run `sudo apt-get update`, before you can find this package. For more information, refer http://www.cgal.org/FAQ.html#debian_packages 
 
 == Download Wiselib and Shawn ==
 * Download wiselib:
