@@ -15,7 +15,7 @@ Please copy these files to
 * ``wiselib.stable/config.h`` and 
 * ``wiselib.testing/config_testing.h``, respectively.
 
-**Do not** add them to the SVN!
+**Do not** add them to the repository!
 
 
 Makefile.template in Applications
@@ -29,7 +29,8 @@ When compiling a Generic Wiselib Application (``wiselib/applications``), the app
 ::
   wiselib/applications/Makefile.local
 
-Again, **do not** add it to the repository! 
+Then, edit the copy to match your local setup.
+Again, **do not** add Makefile.local to the repository! 
 
 
 See [[Generic Wiselib Application]] for more details.
