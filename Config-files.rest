@@ -30,6 +30,7 @@ When compiling a Generic Wiselib Application (``wiselib/applications``), the app
   wiselib/applications/Makefile.local
 
 Then, edit the copy to match your local setup.
+
 Again, **do not** add Makefile.local to the repository! 
 
 
