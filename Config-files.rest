@@ -29,7 +29,7 @@ When compiling a Generic Wiselib Application (``wiselib/applications``), the app
 ::
   wiselib/applications/Makefile.local
 
-Again, **do not** add it to the SVN! 
+Again, **do not** add it to the repository! 
 
 
 See [[Generic Wiselib Application]] for more details.
