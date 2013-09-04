@@ -1,4 +1,3 @@
-
 This Page describes briefly the encoding of queries for the In-Network Query Processing
 component (INQP).
 The implementation can be found in wiselib.testing/algorithms/rdf/inqp/.
@@ -7,8 +6,14 @@ Queries
 =======
 
 A query consists of the following:
+
 * A numeric id (one byte, assumed to uniquely identify the query during its existence in the network)
 * A set of operators
+
+General things to note:
+
+* Values are always 4 byte long and can be either integers, floats or strings (identified by hash value)
+* For hash we use SDBM
 
 Operators
 =======
@@ -26,15 +31,21 @@ Each operator implicitely also defines a subsequent projection
 Base fields
 -------
 
-+----------+--------+-----------+-----------------+
-| QUERY ID | TYPE   | PARENT ID | PROJECTION INFO |
-+----------+--------+-----------+-----------------+
-| 1 byte   | 1 byte | 1 byte    | 4 bytes         |
-+----------+--------+-----------+-----------------+
++----------+--------------+-----------+-----------------+-----------------+--------------------------+
+| QUERY ID | OPERATOOR ID | TYPE      | PARENT ID       | PROJECTION INFO | Type-specific options... |
++----------+--------------+-----------+-----------------+-----------------+--------------------------+
+| 1 byte   | 1 byte       | 1 byte    | 1 byte          |4 bytes          |                          |
++----------+--------------+-----------+-----------------+-----------------+--------------------------+
 
 Query Id
 ``````
 Numerical query id, see above
+
+Operator Id
+```````
+Numerical id of this operator. Must be unique in this query tree.
+0 is reserved for special purposes, operators should be numbered such that
+operators higher in the tree have a higher operator id.
 
 Type
 ``````
@@ -63,6 +74,8 @@ The MSB defines the parent port, the remaining 7 bits the parent operator id, i.
 
   parent_id = (parent_op_id & 0x7f) | (left ? 0 : 0x80)
 
+By definition the root of the operator tree has no parent which is denoted by
+parent_id = 0.
 
 Projection Info
 ``````
@@ -88,10 +101,84 @@ The first output column is defined by the two least-significant bits of the firs
 of the projection info, the second column by the 3rd and 4th bit, etc...
 
 
+Graph Pattern Selection
+---------------
+
+Type:: Selection
+Inputs:: 0
+Outputs:: 1
+
++---------+-----------+-----------+-----------+
+| BITMASK | (VALUE 1) | (VALUE 2) | (VALUE 3) |
++---------+-----------+-----------+-----------+
+| 1 byte  | 4 byte    | 4 byte    | 4 byte    |
++---------+-----------+-----------+-----------+
+
+The Graph Patterns Selection (GPS) is (currently) the only operator
+that is allowed to appear as a leaf in the query tree.
+It never has childs and receives its data directly from the tuple store.
+It will select all tuples that match the specified pattern.
+The selection pattern is specified as follows:
+BITMASK defines which attributes of the input data are to be compared
+(bit 3 = subject, bit 2 = predicate, bit 1 = LSB = object).
+According to that bitmask a number of comparison values follows that will
+be used to compare the according column to.
+
+E.g::
+
+  (?foo 0x1234 0x5678) translates into
+
+  { BIN(011), 0, 0, 0x12, 0x34, 0, 0, 0x56, 0x78 }
+
+In contrast to other operators the projection info in GPS is not only used for
+(re-)stating the type of column to be output but can also be used to trigger
+a conversion from the string-only tuplestore.
 
 
+General Selection
+--------------
+
+Type:: Selection
+Inputs:: 1
+Outputs:: 1
+
++-----------+-----------+------------------------+
+| #CRITERIA | #VALUES   | Criteria... Values...  |
++-----------+-----------+------------------------+
+| 1 byte    | 1 byte    |                        |
++-----------+-----------+------------------------+
+
+The general selection allows more sophisticated comparisons.
+It defines a number of critera, followed by a number of values.
+
+The first criterion always refers to the first input column
+and defines how to compare it and to what.
+If the criterion does not set the AGAIN flag (MSB), the next criterion
+will refer to the following column. If it does set the AGAIN flag, it will
+refer to the same column.
 
 
++-------+-----------------+---------------+
+| AGAIN | CRITERION       | VALUE INDEX   |
++-------+-----------------+---------------+
+| 1 bit | 4 bit           | 1 bit         |
++-------+-----------------+---------------+
+| MSB                                 LSB |
++-----------------------------------------+
+
+===== ========
+0x00  Ignore (always matches)
+0x08  ==
+0x10  <
+0x18  <=
+0x20  >
+0x28  >=
+0x30  !=
+----- --------
+0x80  AGAIN
+----- --------
+0-7   Value index
+===== ========
 
 
 
