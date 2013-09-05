@@ -166,6 +166,11 @@ refer to the same column.
 | MSB                                 LSB |
 +-----------------------------------------+
 
+The table belows gives possible values for a criterion field, that
+can be or'ed together (i.e. 0x20 | 0x80 | 3 means "the current attribute
+has to be > than the attribute with index 3, another criterion for this
+attribute will follow").
+
 ===== ========
 0x00  Ignore (always matches)
 0x08  ==
