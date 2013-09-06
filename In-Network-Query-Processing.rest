@@ -104,9 +104,17 @@ of the projection info, the second column by the 3rd and 4th bit, etc...
 Graph Pattern Selection
 ---------------
 
-Type:: Selection
-Inputs:: 0
-Outputs:: 1
+Type
+	Selection
+
+Inputs
+	0
+
+Outputs
+	1
+
+Options length
+	4, 8 or 12 byte
 
 +---------+-----------+-----------+-----------+
 | BITMASK | (VALUE 1) | (VALUE 2) | (VALUE 3) |
@@ -138,9 +146,17 @@ a conversion from the string-only tuplestore.
 General Selection
 --------------
 
-Type:: Selection
-Inputs:: 1
-Outputs:: 1
+Type
+	Selection
+
+Inputs
+	1
+
+Outputs
+	1
+
+Options length
+	2..? byte
 
 +-----------+-----------+------------------------+
 | #CRITERIA | #VALUES   | Criteria... Values...  |
@@ -185,6 +201,83 @@ attribute will follow").
 0-7   Value index
 ===== ========
 
+
+
+
+Simple Local Join
+---------------
+
+Type
+	Join
+
+Inputs
+	2
+
+Outputs
+	1
+
+Options length
+	1 byte
+
+The simple local join simply compares an attribute of its left child with an
+attribute of its right child (for equality). Both attribute indices are identified by a
+single byte, the left attribute index in the high bits, the right one in the
+low bits, i.e.::
+
+	byte = (left_attr_index << 4) | right_attr_index;
+
+
+Collect
+-----------
+
+Type
+	Distributed
+
+Inputs
+	1
+
+Outputs
+	0
+
+Options length
+	0 byte
+
+The collect operator simple sends its input tuple to the sink for further
+processing (sorting, non-local joins etc...).
+
+
+Aggregation
+-------------
+
+Type
+	Distributed Aggregation
+
+Inputs
+	1
+
+Outputs
+	0
+
+Options length
+	1..? byte
+
+
+===== ========
+0     GROUP BY this attribute
+1     SUM()
+2     AVG()
+3     COUNT()
+4     MIN()
+5     MAX()
+----- --------
+0x80  AGAIN
+===== ========
+
++------------+---------------------------+
+| #OPERATORS | Aggregation Operations... |
++------------+---------------------------+
+| 1 byte     |                           |
++------------+---------------------------+
 
 
 
