@@ -13,7 +13,7 @@ A query consists of the following:
 General things to note:
 
 * Values are always 4 byte long and can be either integers, floats or strings (identified by hash value)
-* For hash we use SDBM
+* For hash we use SDBM, see http://www.cse.yorku.ca/~oz/hash.html and wiselib.testing/algorithms/hash/sdbm.h
 
 Operators
 =======
