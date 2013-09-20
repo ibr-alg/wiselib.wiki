@@ -1,21 +1,21 @@
 ##Prerequisites
-*[Arduino Toolchain](https://github.com/ibr-alg/Arduino/)
+* [Arduino Toolchain](https://github.com/ibr-alg/Arduino/)
 The Arduino library used for integration with wiselib will be in the lite branch
 `git clone git://github.com/ibr-alg/Arduino.git`
 `cd Arduino`
 `git checkout lite`
 
-*Arduino XBee library 
+* Arduino XBee library 
 The XBee library needs to be used which is merged with the Arduino lite branch so no external download is necessary.
 
-*Hardware requirements
+* Hardware requirements
 [XBee Series 1 modules](http://www.hobbytronics.co.uk/xbee-1mw-chip)
 or/and
 [XBee Series 2 modules](http://www.hobbytronics.co.uk/xbee-pro-s2-50mw-wire?keyword=xbee%20pro%20s2b)
 
 [Arduino Wireless Shield](http://arduino.cc/en/Main/ArduinoWirelessShield)
 
-*Configuration
+* Configuration
 The XBee radios need to be configured before they can be tested. For testing purposes, one can be configured as the co-ordinator and the other as the end device.
 This is the [XBee Configuration guide](http://code.google.com/p/xbee-api/wiki/XBeeConfiguration) for configuring both Series 1 & 2 devices. The X-CTU application mentioned in the guide is a windows only application. To run it on linux, use [this](https://github.com/TauLabs/TauLabs/wiki/Xbee-Programming-on-Linux) guide.
 
