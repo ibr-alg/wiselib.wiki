@@ -9,9 +9,7 @@ The Arduino library used for integration with wiselib will be in the lite branch
 
 `git checkout lite`
 
-* **Arduino XBee library** 
-
-The Arduino XBee library needs to be used which is merged with the Arduino lite branch so no external download is necessary.
+The XBee library has been merged in the branch already.
 
 * **Hardware requirements**
 
@@ -35,7 +33,7 @@ The example apps for Series 1 module testing can be found in `wiselib.testing/ap
 
 `xbee_radio_receive_app` for Rx device
 
-Same goes for Series 2 modules.
+Similarly for Series 2 module, `xbeeS2_radio_app` and `xbeeS2_radio_receive_app`
 
 Update the paths in the Makefile and make the necessary changes to use the `PORT` which could be `/dev/ttyUSB#` or `/dev/ttyACM#` based on your machine.
 
