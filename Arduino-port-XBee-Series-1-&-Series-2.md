@@ -1,12 +1,14 @@
 ##Prerequisites
 * [Arduino Toolchain](https://github.com/ibr-alg/Arduino/)
+
 The Arduino library used for integration with wiselib will be in the lite branch
 `git clone git://github.com/ibr-alg/Arduino.git`
 `cd Arduino`
 `git checkout lite`
 
 * Arduino XBee library 
-The XBee library needs to be used which is merged with the Arduino lite branch so no external download is necessary.
+
+The Arduino XBee library needs to be used which is merged with the Arduino lite branch so no external download is necessary.
 
 * Hardware requirements
 [XBee Series 1 modules](http://www.hobbytronics.co.uk/xbee-1mw-chip)
