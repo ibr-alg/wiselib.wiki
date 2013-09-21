@@ -35,6 +35,8 @@ The example apps for Series 1 module testing can be found in `wiselib.testing/ap
 
 Similarly for Series 2 module, `xbeeS2_radio_app` and `xbeeS2_radio_receive_app`
 
+(For the Series 2 radio, the destination address(`SH` & `SL`) can be changed within the example_app with variables `MSB` and `LSB`)
+
 Update the paths in the Makefile and make the necessary changes to use the `PORT` which could be `/dev/ttyUSB#` or `/dev/ttyACM#` based on your machine.
 
 Make sure that while running `make` the Arduino is connected to the right `PORT` and that the switch on the Wireless shield is in `USB` position. While running the program, the switch should be in `Micro` position.
