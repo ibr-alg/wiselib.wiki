@@ -177,7 +177,7 @@ refer to the same column.
 +-------+-----------------+---------------+
 | AGAIN | CRITERION       | VALUE INDEX   |
 +-------+-----------------+---------------+
-| 1 bit | 4 bit           | 1 bit         |
+| 1 bit | 4 bit           | 3 bit         |
 +-------+-----------------+---------------+
 | MSB                                 LSB |
 +-----------------------------------------+
@@ -201,7 +201,39 @@ attribute will follow").
 0-7   Value index
 ===== ========
 
+The value index may refer to constants (=values given with operator) and/or input
+columns. The lower #VALUES indices refer to the values given with the operator,
+higher indices refer to values from the input row.
 
+
+For the following examples we use for "clarity" (in line with the table above):
+
+IGN = 0x00
+LT = 0x10
+AGAIN = 0x80
+
+Example::
+
+	2, 1, IGN, LT | 0, 0x12, 0x23, 0x45, 0x67
+	
+means: 2 critera, 1 value, ignore 0th column, 1st column has to be lower
+than
+the value with index 0, which is the provided constant 0x12234567.
+
+Example::
+
+	2, 0, IGN, LT | 0
+
+means: 1 criteria, 0 values, ignore 0th column, 1st column has to be lower
+than the value with index 0.
+Here this is not a constant, as there are 0 constants provided, but the first
+column of the input row, similarily::
+
+	2, 0, IGN, LT | 2
+
+would compare 1st column < 2nd colmumn. This could be equivalently written as::
+
+	3, 0, IGN, IGN, GT | 1
 
 
 Simple Local Join
@@ -225,6 +257,10 @@ single byte, the left attribute index in the high bits, the right one in the
 low bits, i.e.::
 
 	byte = (left_attr_index << 4) | right_attr_index;
+
+A crossjoin can be achieved by setting
+
+	byte = 0xff;
 
 
 Collect
