@@ -1,4 +1,3 @@
-
 ## We are participating in Google Summer of Code 2013!
 
 We are happy to announce that the Wiselib project has been accepted by Google for the Summer of Code 2013 as a [mentoring organization](http://www.google-melange.com/gsoc/org/google/gsoc2013/wiselib). We would like to invite students interested in wireless communication, sensor networks and/or micro controller programming to get in touch with us and discuss possible projects for GSoC applications. All the necessary information as well as project ideas can be found at our [GSoC project site](http://www.wiselib.org/gsoc/). We’re looking forward to hearing from you.
@@ -85,6 +84,10 @@ Algorithms can be directly integrated in your application. For example, when dev
 
   - [[iSense Wiselib Application|Direct-Integration-iSense-Application]] (Direct integration in iSense applications)
   - [[Shawn Wiselib Application|Direct-Integration-Shawn-Application]] (Direct integration in Shawn processor)
+
+### Services
+
+* [Wiselib Online Editing Service](http://wisebender.cti.gr/)
 
 ### Tutorials
 
