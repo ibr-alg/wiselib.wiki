@@ -12,7 +12,7 @@ Algorithms can be directly integrated in your application. For example, when dev
 
   - ``git://github.com/ibr-alg/wiselib.git``
 
-* **Download zipped archive:**
+* **Download zipped archive: (probably outdated - use the git!)**
 
   - [Wiselib Source (tgz)](http://www.ibr.cs.tu-bs.de/users/tbaum/wiselib/wiselib.tgz>) - *2011-07-20*
   - [Wiselib Source (zip)](http://www.ibr.cs.tu-bs.de/users/tbaum/wiselib/wiselib.zip>) - *2011-07-20*
