@@ -1,9 +1,3 @@
-## We are participating in Google Summer of Code 2013!
-
-We are happy to announce that the Wiselib project has been accepted by Google for the Summer of Code 2013 as a [mentoring organization](http://www.google-melange.com/gsoc/org/google/gsoc2013/wiselib). We would like to invite students interested in wireless communication, sensor networks and/or micro controller programming to get in touch with us and discuss possible projects for GSoC applications. All the necessary information as well as project ideas can be found at our [GSoC project site](http://www.wiselib.org/gsoc/). We’re looking forward to hearing from you.
-
-![gsocimage](https://raw.github.com/wiki/ibr-alg/wiselib/soc-logo-google-color.jpg)
-
 ## What is the Wiselib?
 
 The Wiselib is an algorithms library for networked embedded devices. It contains various algorithm classes (for instance, localization or routing) that can be compiled for several platforms such as iSense or Contiki, or the sensor network simulator [Shawn](http://shawn.sf.net). It is completely written in C++, and uses templates in the same way as [Boost](http://www.boost.org) and [CGAL](http://www.cgal.org). This makes it possible to write generic and platform independent code that is very efficiently compiled for the various platforms.
@@ -125,7 +119,7 @@ Wiselib Design (concepts and models) is documented as Doxygen documentation. Fol
 * [[Delegates|Background-Delegates]] (concept for callback realization without virtual member functions)
 
 
-## GSoC 2012
+## GSoC results
 
 * [[OpenWrt Port + Zeroconf Neighborhood]]
 * [[Android Port + Zeroconf Neighborhood]]
