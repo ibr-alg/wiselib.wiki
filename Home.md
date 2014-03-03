@@ -1,3 +1,11 @@
+## +++ Participating at Google Summer of Code 2014 +++
+
+The Wiselib project is proud to announce that it was selected as a mentoring organization for [Google Summer of Code 2014](https://www.google-melange.com/gsoc/homepage/google/gsoc2014)!
+
+We give talented students the opportunity to solve interesting problems in algorithms and protocols for networked embedded systems, such as wireless sensor nodes, or smartphones. Projects around the Wiselib involve working with embedded devices, solving diverse challenges w.r.t. communication protocols and standards, embedded platforms, and embedded applications. Depending on the problem at hand this includes programming on PCs, testbeds of sensor nodes, and Android or iOS smartphones.
+We are looking forward to get to know students that want to work on the Wiselib
+during GSoC, if you are interested be sure to check out our [Wiselib GSoC Page](http://www.wiselib.org/gsoc) for project ideas and further information and visit our freenode IRC channel **#wiselib**!
+
 ## What is the Wiselib?
 
 The Wiselib is an algorithms library for networked embedded devices. It contains various algorithm classes (for instance, localization or routing) that can be compiled for several platforms such as iSense or Contiki, or the sensor network simulator [Shawn](http://shawn.sf.net). It is completely written in C++, and uses templates in the same way as [Boost](http://www.boost.org) and [CGAL](http://www.cgal.org). This makes it possible to write generic and platform independent code that is very efficiently compiled for the various platforms.
