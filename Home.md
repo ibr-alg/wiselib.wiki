@@ -1,5 +1,7 @@
 ## +++ Participating at Google Summer of Code 2014 +++
 
+![](http://www.wiselib.org/gsoc/gsoc2014.png)
+
 The Wiselib project is proud to announce that it was selected as a mentoring organization for [Google Summer of Code 2014](https://www.google-melange.com/gsoc/homepage/google/gsoc2014)!
 
 We give talented students the opportunity to solve interesting problems in algorithms and protocols for networked embedded systems, such as wireless sensor nodes, or smartphones. Projects around the Wiselib involve working with embedded devices, solving diverse challenges w.r.t. communication protocols and standards, embedded platforms, and embedded applications. Depending on the problem at hand this includes programming on PCs, testbeds of sensor nodes, and Android or iOS smartphones.
