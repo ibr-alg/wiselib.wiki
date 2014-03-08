@@ -206,11 +206,11 @@ a guess, which modules cause the failure and disable them in ccmake.
 The example here assumes a rather feature-rich shawn configuration,
 a more lightweight Makefile.local entry would be:
 
-````Makefile
+```Makefile
 export SHAWN_LINK_LIBS=-rdynamic -lshawnlib -llegacyapps -lapps_exampleslib \
 	-lapps_externalapplib -lshawnlib \
 	-ldl
-````
+```
 
 
 
