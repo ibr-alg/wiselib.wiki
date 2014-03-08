@@ -191,3 +191,26 @@ wiselib.testing/config_testing.h
 .gitignore
 ```
 The last line actually says to git to ignore .gitignore file too.
+
+== Troubleshooting ==
+
+The shawn and wiselib repositories in the VM are likely outdated, update
+both and try again!
+
+When compiled with all features, shawn requires a lot of internal and external
+dependencies, some of which might not currently work or be available for
+different reasons.
+If your compile goes wrong, take a long stare at the error messages to take
+a guess, which modules cause the failure and disable them in ccmake.
+
+The example here assumes a rather feature-rich shawn configuration,
+a more lightweight Makefile.local entry would be:
+
+````Makefile
+export SHAWN_LINK_LIBS=-rdynamic -lshawnlib -llegacyapps -lapps_exampleslib \
+	-lapps_externalapplib -lshawnlib \
+	-ldl
+````
+
+
+
