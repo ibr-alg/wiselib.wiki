@@ -2,11 +2,11 @@
 
 **Before compiling your first application**, the appropriate paths must be set. Therefore the file
 
-    wiselib/applications/Makefile.template
+    wiselib/apps/generic_apps/Makefile.template
 
 **must be copied** to
 
-    wiselib/applications/Makefile.local
+    wiselib/apps/generic_apps/Makefile.local
 
 and the paths for the platforms to be used for compilation must be adapted.
 
