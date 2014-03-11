@@ -14,7 +14,7 @@ and the paths for the platforms to be used for compilation must be adapted.
 
 Once this is done, **change to**
 
-    wiselib/applications/example_app
+    wiselib/apps/generic_apps/example_app
 
 There is already a Makefile included, so that you only need to call
 
