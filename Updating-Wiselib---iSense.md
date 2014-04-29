@@ -1,4 +1,4 @@
-In case you want to update the wiselib (e.g., in the VM) to a newer version, you can use the "git pull". In the VM, you can do so by executing "git pull" in the directory ~/wiselib in your home directory.
+In case you want to update the wiselib (e.g., in the VM) to a newer version, you can use the "git pull" command. In the VM, you can do so by executing "git pull" in the directory ~/wiselib in your home directory.
 Depending on your working copy, you'll maybe have to execute "git stash" before so stash your changes and "git stash apply" afterwards.
 
 If you are using the wiselib for the iSense nodes, you will likeley have to update to a newer iSense version as well. First, download the following file: http://coalesenses.com/download/iSenseIPv4Firmware_2v0.zip then extract it to 
