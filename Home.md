@@ -99,6 +99,7 @@ Algorithms can be directly integrated in your application. For example, when dev
 * [[Wiselib School - Slides and Source Code|Tutorials-Wiselib-School]]
 * [[Programming Hints]]
 * [[All-in-one - Wiselib and Shawn installation and integration]]
+* [[Updating Wiselib / iSense]]
 
 ### Advanced Topics
 
