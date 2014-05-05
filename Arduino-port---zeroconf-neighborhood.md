@@ -14,6 +14,8 @@ The Wiring library provided with the Arduino environment is too big for usage wi
 `cd EthernetBonjour`
 `git checkout wiselib-zeroconf`
 
+For compilation you will also need an AVR GCC and the AVR libc (package names are e.g. avr-gcc and avr-libc in Arch linux)
+
 ##Testing
 
 You can change the MAC, IP, netmask, gateway settings for the Arduino board in `wiselib.testing/external_interface/arduino/arduino_types.h`
