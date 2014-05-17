@@ -19,4 +19,4 @@ with
 
 > \# LDFLAGS += -march=ba2 
 
-(that is: uncomment that line) and you should be good to go.
+(that is: comment that line) and you should be good to go.
