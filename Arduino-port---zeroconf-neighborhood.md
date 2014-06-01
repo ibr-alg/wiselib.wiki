@@ -20,9 +20,9 @@ For compilation you will also need an AVR GCC and the AVR libc (package names ar
 
 You can change the MAC, IP, netmask, gateway settings for the Arduino board in `wiselib.testing/external_interface/arduino/arduino_types.h`
 
-Make sure your Wiselib is up to date, and you're using the `arduino` branch.
+Make sure your Wiselib is up to date, and you're using the `master` branch.
 
-`git checkout arduino`
+`git checkout master`
 `cd apps/arduino_apps`
 
 Update the paths in the `Makefile` and make sure your Arduino board is connected and the right `PORT` is set.
