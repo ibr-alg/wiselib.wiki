@@ -127,6 +127,7 @@ LIBRARY_OUTPUT_PATH=/home/<username>/shawn/libraries
 INCLUDE_PATH_BOOST=/usr/include/boost
 INCLUDE_PATH_CAIRO=/usr/include/cairo
 INCLUDE_PATH_CGAL=/usr/include/cgal
+INCLUDE_PATH_CGAL_COMPILER_CON=
 INCLUDE_PATH_GLUT=/usr/include/GL
 LIB_PATH_BOOST=/usr/lib
 LIB_PATH_CAIRO=/usr/lib
