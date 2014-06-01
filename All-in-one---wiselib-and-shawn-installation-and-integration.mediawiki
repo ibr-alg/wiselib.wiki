@@ -1,5 +1,9 @@
 == Introduction ==
-This tutorial was created to help programmers and mostly users to use Wiselib and shawn. Although this repo is about wiselib, shawn is a powerful simulator that helps a lot when you want to simulate algorithms you create in wiselib, thus installation and configuration guide is included. The tutorial is based on the following outdated guides:
+This tutorial was created to help programmers and mostly users to use Wiselib
+and shawn. Although this repo is about wiselib, shawn is a powerful simulator
+that helps a lot when you want to simulate algorithms you create in wiselib,
+thus installation and configuration guide is included. The tutorial is based
+on the following outdated guides:
 #[[https://github.com/CEID-DS/cbox/wiki/Installing-Wiselib-%26-shawn]]
 #[[https://github.com/ibr-alg/wiselib/wiki/Direct-integration-shawn-application]]
 #[[https://github.com/ibr-alg/wiselib/wiki/Config-files]]
@@ -8,9 +12,12 @@ This tutorial was created to help programmers and mostly users to use Wiselib an
 Obviously most credits go to these authors.
 
 == Requirements ==
-Although this guide was tested under lubuntu environment, it should work for any linux based machine(and also in windows under cygwin but it's not recommended). You should have installed git. In debian based distros you can install them by typing:
+Although this guide was tested under lubuntu environment, it should work for
+any linux based machine(and also in windows under cygwin but it's not
+recommended). You should have installed git. In debian based distros you can
+install them by typing:
 ```bash
-sudo apt-get install git subversion build-essential build-cmake cmake-curses-gui libboost-thread-dev libcgal-dev freeglut3-dev libboost-regex-dev libboost-system-dev
+sudo apt-get install git subversion build-essential cmake cmake-curses-gui libboost-thread-dev libcgal-dev freeglut3-dev libboost-regex-dev libboost-system-dev libcairo2-dev
 ```
 Some debian systems may complain of not being able to find libcgal-dev. In such case, you need to add the following 
 ```bash
@@ -30,7 +37,10 @@ git clone https://github.com/itm/shawn.git
 ```
 
 == Configure Wiselib ==
-* The rest assume that you have downloaded wiselib and shawn in folder <nowiki>/home/<username>/wiselib and /home/<username>/shawn</nowiki> respectively. If its not the case, please change the commands bellow approprietly.
+* The rest assume that you have downloaded wiselib and shawn in folder
+  <nowiki>/home/<username>/wiselib and /home/<username>/shawn</nowiki>
+  respectively. If its not the case, please change the commands bellow
+  approprietly.
 * Copy std_config.h to config.h
 ```bash
 cp ~/wiselib/wiselib.stable/std_config.h ~/wiselib/wiselib.stable/config.h
@@ -100,7 +110,13 @@ MODULE_APPS_EXTERNAL_APPLICATION ON
 MODULE_APPS_READING ON
 MODULE_APPS_TOPOLOGY ON
 MODULE_APPS_WISELIB ON
+MODULE_APPS_LOCALIZATION ON
+MODULE_APPS_VIS ON
 OPT_ENABLE_SHAWN_REALTIME ON
+OPT_ENABLE_BOOST ON
+OPT_ENABLE_CAIRO ON
+OPT_ENABLE_CGAL ON
+OPT_ENABLE GLUT ON
 ```
 * Type c
 * Set INCLUDE_PATH_WISELIB_STABLE and INCLUDE_PATH_WISELIB_TESTING to the full path of your wiselib/wiselib.stable and wiselib/wiselib.testing directories
@@ -108,11 +124,22 @@ OPT_ENABLE_SHAWN_REALTIME ON
 INCLUDE_PATH_WISELIB_STABLE=/home/<username>/wiselib/wiselib.stable
 INCLUDE_PATH_WISELIB_TESTING=/home/<username>/wiselib/wiselib.testing
 LIBRARY_OUTPUT_PATH=/home/<username>/shawn/libraries
+INCLUDE_PATH_BOOST=/usr/include/boost
+INCLUDE_PATH_CAIRO=/usr/include/cairo
+INCLUDE_PATH_CGAL=/usr/include/cgal
+INCLUDE_PATH_GLUT=/usr/include/GL
+LIB_PATH_BOOST=/usr/lib
+LIB_PATH_CAIRO=/usr/lib
+LIB_PATH_CGAL=/usr/lib
+LIB_PATH_GLUT=/usr/lib
 ```
 * Type c & g
 * Execute: make
 
-The required Wiselib module is already part of Shawn. However, it is possible to add Wiselib examples to Shawn. Therefore, a legacyapps-Folder must be created, which can contain additional modules. The next two sub-sections are optional, but highly recommended.
+The required Wiselib module is already part of Shawn. However, it is possible
+to add Wiselib examples to Shawn. Therefore, a legacyapps-Folder must be
+created, which can contain additional modules. The next two sub-sections are
+optional, but highly recommended.
 
 === Creating Legacyapps (Optional!) ===
 First of all, the Wiselib module must be added to Shawn. Since it is not yet part of the official Shawn release, it must be added as a legacy application (described in [http://shawnwiki.coalesenses.com/index.php?title=Extending_basics#Creating_Legacyapps-Directory Shawn Wiki]). Basically, this only requires three steps:
@@ -193,6 +220,29 @@ wiselib.testing/config_testing.h
 The last line actually says to git to ignore .gitignore file too.
 
 == Troubleshooting ==
+
+=== cairo.h not found ===
+
+To resolve cairo.h not found errors use this work around:
+```bash
+sudo cp /usr/include/cairo/* /usr/include/
+```
+
+=== Expected unqualified-id... in vis_refresh_liveview.cpp ===
+
+There might be an error looking like
+```
+vis_refresh_liveview.cpp:58:47: error: expected unqualified-id before
+numeric constant
+       boost::xtime_get(&last_refresh_, boost::TIME_UTC);
+```
+
+Run:
+gedit ~/shawn/src/apps/vis/events/vis_refresh_liveview.cpp
+and then
+rename all "TIME_UTC" to "TIME_UTC_"
+
+=== Does not compile / Dependency Problems ===
 
 The shawn and wiselib repositories in the VM are likely outdated, update
 both and try again!
