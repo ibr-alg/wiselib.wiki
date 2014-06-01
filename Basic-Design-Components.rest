@@ -7,9 +7,7 @@ Structure
 
 The Wiselib is divided into multiple parts: The external interface that defines the interface to the OS, the internal interface that defines internally available data structures, and algorithms such as routing or time synchronization. As with other C++ template libraries such as the STL or CGAL, the fundamental design parts are `concepts` and `models`. A concept is an `interface description`, only existing in documentation. It describes exactly both the types that are defined in a class, and the provided methods with expected parameters. A model in turn is the `implementation` of one (or also more) concepts - each type and each method that is described in the concept must be provided in the model.
 
-Algorithms are, as basically everything else within the Wiselib, implemented as templates. They expect the implementations (models) of several concepts as template parameters - e.g., a radio for sending messages and a timer for time-based event registration, thereby only knowing the interface description, and not which implementation is passed; thus, the compiler would resolve each call to the underlying OS directly at compile time. Consequently, it is not known inside an algorithm for which platform is will be compiled. The general idea is indicated in the following figure.
-
-[[Image(architecture.png, 600px, nolink)]]
+Algorithms are, as basically everything else within the Wiselib, implemented as templates. They expect the implementations (models) of several concepts as template parameters - e.g., a radio for sending messages and a timer for time-based event registration, thereby only knowing the interface description, and not which implementation is passed; thus, the compiler would resolve each call to the underlying OS directly at compile time. Consequently, it is not known inside an algorithm for which platform is will be compiled. 
 
 Next, each part of the Wiselib (connection to the underlying OS, data structures, platform independent serialization for heterogeneous message delivery) is described separately, as well as a first example of integrating a Wiselib algorithm in the own application.
 
