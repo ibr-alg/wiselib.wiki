@@ -64,17 +64,13 @@ export SHAWN_INCLUDE_DIR=/home/<username>/shawn
 ...
 export SHAWN_LIB_DIR=$(SHAWN_INCLUDE_DIR)/libraries
 ...
-#Small example with only basic libs
-#export SHAWN_LINK_LIBS=-rdynamic -lshawnlib -llegacyapps -lapps_exampleslib \
-        -lapps_externalapplib -lshawnlib \
-        -ldl
-...
-#Full example with most libs
 export SHAWN_LINK_LIBS=-rdynamic -lshawnlib -lapps_wiseliblib -lapps_topologylib -lapps_readinglib \
                        -lapps_testbedservicelib -lapps_exampleslib -lapps_externalapplib -lshawnlib \
-                       -ldl -lboost_date_time-mt -lboost_thread-mt -lapps_wisemllib
+                       -ldl -lboost_date_time -lboost_thread -lboost_system -lboost_regex -lapps_wisemllib \
+					   -lapps_vislib -lapps_localizationlib -lcairo -lpng -lfreetype -lfontconfig -lz -lGL -lglut -lGLU
+
 ```
-As seen above, you '''comment''' the small example export and '''uncomment''' the full example export. 
+
 
 * Now you should be able to use wiselib. Keep in mind that we have not set up shawn yet. To test that wiselib works navigate to apps/pc_apps/timer_test and hit make. Then by running timer_test you should receive<nowiki> "It's time!" </nowiki>message.
 
