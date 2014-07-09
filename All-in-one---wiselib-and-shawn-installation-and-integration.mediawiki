@@ -139,25 +139,6 @@ to add Wiselib examples to Shawn. Therefore, a legacyapps-Folder must be
 created, which can contain additional modules. The next two sub-sections are
 optional, but highly recommended.
 
-=== Creating Legacyapps (Optional!) ===
-First of all, the Wiselib module must be added to Shawn. Since it is not yet part of the official Shawn release, it must be added as a legacy application (described in [http://shawnwiki.coalesenses.com/index.php?title=Extending_basics#Creating_Legacyapps-Directory Shawn Wiki]). Basically, this only requires three steps:
-
-* Create a folder where your Shawn legacy applications should be located (for instance, at shawn/src/legacyapps - in parallel to the existing apps and sys directories)
-```bash
-mkdir ~/shawn/src/legacyapps
-```
-* Copy [http://www.ibr.cs.tu-bs.de/users/tbaum/wiselib/legacyapps_init.h legacyapps_init.h] and [http://www.ibr.cs.tu-bs.de/users/tbaum/wiselib/legacyapps_init.cpp legacyapps.cpp] to this newly created folder
-```bash
-wget http://www.ibr.cs.tu-bs.de/users/tbaum/wiselib/legacyapps_init.h http://www.ibr.cs.tu-bs.de/users/tbaum/wiselib/legacyapps_init.cpp
-```
-* Go to shawn/buildfiles, call ccmake ../src, and set LEGACYAPPS_PATH
-```bash
-LEGACYAPPS_PATH=/home/<username>/shawn/src/legacyapps
-```
-Then press <nowiki> "c" </nowiki>. Then a new option will appear, CONFIGURE_LEGACYAPPS. Set this option to ON and then press <nowiki> "c", "g", and "q" </nowiki>.
-
-* To finish this step you must run make again.
-
 === Download Wiselib examples module into Shawn (Optional!) ===
 
 Once the legacyapps folder is created, you can add Wiselib Shawn examples. Copy wiselib_examples
@@ -181,9 +162,9 @@ cd wiselib/apps/generic_apps/example_app
 ```bash
 make shawn
 ```
-* Execute: ./example_app -f test.conf (The default processor when you build with target shawn is wiselib_shawn_standalone)
+* Execute: ./example_app -f shawn.conf (The default processor when you build with target shawn is wiselib_shawn_standalone)
 ```bash
-./example_app -f test.conf
+./example_app -f shawn.conf
 ```
 
 == Git Hints & Tips ==
