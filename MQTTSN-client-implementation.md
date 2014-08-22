@@ -178,7 +178,7 @@ It is possible to register a function which will process a data provided by PUBL
 
 ***
 
-Check [Example MQTT-SN network](https://github.com/ibr-alg/wiselib/wiki/Example-MQTTSN-network-(RPi-and-Arduino)) with use of Raspberry Pi and Arduino
+Check [Example MQTT-SN network](https://github.com/ibr-alg/wiselib/wiki/Example-MQTTSN-network-(Raspberry-Pi-and-Arduino)) with use of Raspberry Pi and Arduino
 
 ***
 
