@@ -1,10 +1,10 @@
-## +++ Participating at Google Summer of Code 2014 +++
+## +++ Applying for Google Summer of Code 2015 +++
 
-![](http://www.wiselib.org/gsoc/gsoc2014.png)
+![](https://1-ps.googleusercontent.com/sxk/lUi00NOiZZtaYcm5-HDw_Ypz0k/s.google-melange.appspot.com/www.google-melange.com/soc/content/2-1-20150218/images/gsoc/logo/banner-gsoc2015.png.pagespeed.ce.1-XG35qq3RrtSZu6d9nl.png)
 
-The Wiselib project is proud to announce that it was selected as a mentoring organization for [Google Summer of Code 2014](https://www.google-melange.com/gsoc/homepage/google/gsoc2014)!
+The Wiselib project is applying for [Google Summer of Code 2015]!
 
-We give talented students the opportunity to solve interesting problems in algorithms and protocols for networked embedded systems, such as wireless sensor nodes, or smartphones. Projects around the Wiselib involve working with embedded devices, solving diverse challenges w.r.t. communication protocols and standards, embedded platforms, and embedded applications. Depending on the problem at hand this includes programming on PCs, testbeds of sensor nodes, and Android or iOS smartphones.
+We hope that we will have the support of Google to give talented students the opportunity to solve interesting problems in algorithms and protocols for networked embedded systems, such as wireless sensor nodes, or smartphones. Projects around the Wiselib involve working with embedded devices, solving diverse challenges w.r.t. communication protocols and standards, embedded platforms, and embedded applications. Depending on the problem at hand this includes programming on PCs, testbeds of sensor nodes, and Android or iOS smartphones.
 We are looking forward to get to know students that want to work on the Wiselib
 during GSoC, if you are interested be sure to check out our [Wiselib GSoC Page](http://www.wiselib.org/gsoc) for project ideas and further information and visit our freenode IRC channel **#wiselib**!
 
