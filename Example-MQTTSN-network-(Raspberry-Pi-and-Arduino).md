@@ -29,7 +29,7 @@ XBee 2 (Client) :
 * CH: 0C
 * ID: 1111
 * BD: 6 (56700 baud rate)
-* CE: 1 (End device)
+* CE: 0 (End device)
 
 [XBee configuration tutorial](http://code.google.com/p/xbee-api/wiki/XBeeConfiguration)
 
